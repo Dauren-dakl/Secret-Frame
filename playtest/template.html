@@ -1,0 +1,184 @@
+<!doctype html><html lang="kk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5fbff"><title>Secret Frame</title><style>:root{color-scheme:light;--paper:#f5fbff;--panel:#fff;--ink:#132d40;--muted:#425f72;--line:#b2d5e7;--blue:#126792;--wash:#e3f4ff;--chip:#cbe9fa;--shadow:#2a628a28;--ghost:#1a7097;--pattern:.115}
+:root[data-theme=dark]{color-scheme:dark;--paper:#121018;--panel:#221c2c;--ink:#faf5ff;--muted:#d5c7e2;--line:#574261;--blue:#d6b4ff;--wash:#302438;--chip:#483150;--shadow:#0006;--ghost:#d4a6ff;--pattern:.14}
+*{box-sizing:border-box}body{margin:0;font:16px/1.48 system-ui,sans-serif;background:var(--paper);color:var(--ink);min-height:100vh}body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:url("__PATTERN__");background-size:336px;opacity:var(--pattern);z-index:0}:root[data-theme=dark] body:before{filter:brightness(1.7) hue-rotate(63deg)}
+main{position:relative;width:min(100%,540px);margin:auto;padding:16px clamp(15px,5vw,26px) max(32px,env(safe-area-inset-bottom));overflow-wrap:anywhere}header{display:flex;align-items:center;gap:10px;padding:1px 0 15px;border-bottom:1px solid var(--line);margin-bottom:24px}header b{font-size:17px;font-weight:850;letter-spacing:-.045em}.mark{position:relative;background:var(--blue);color:var(--panel);width:32px;height:32px;border-radius:9px;display:grid;place-items:center;font-weight:900;font-size:21px}
+h1{font-size:clamp(30px,8vw,44px);letter-spacing:-.052em;line-height:1.1;margin:12px 0}p,label{color:var(--muted)}p{margin:10px 0 19px}button,textarea{font:inherit;color:inherit}button{display:block;width:100%;margin:10px 0;border:1px solid var(--line);border-radius:15px;background:var(--panel);padding:13px 15px;font-weight:650;box-shadow:0 4px 0 var(--shadow),0 7px 14px var(--shadow);cursor:pointer;text-align:center;transition:transform .15s ease,box-shadow .15s ease;overflow-wrap:anywhere}button:active:not(:disabled){transform:translateY(3px) scale(.985);box-shadow:0 1px 0 var(--shadow)}button:focus-visible,textarea:focus-visible{outline:3px solid var(--blue);outline-offset:3px}button:disabled{opacity:.46;box-shadow:none}button.primary{background:var(--blue);color:var(--panel);border-color:var(--blue)}button#theme{margin:0 0 0 auto;width:44px;height:44px;padding:0;line-height:1;font-size:22px;border-radius:50%}#theme[aria-pressed=true]{background:var(--chip)}
+.deck{position:relative;text-align:left;background:linear-gradient(115deg,var(--panel),var(--wash));min-height:135px;isolation:isolate;overflow:hidden;padding:18px;margin:16px 0}.deck .info{position:relative;z-index:2;width:53%;display:grid;gap:8px;justify-items:start}.deck strong{font-size:clamp(21px,6vw,32px);line-height:1.02;letter-spacing:-.05em}.deck small{font-size:13px;color:var(--muted)}.deck .arrow{width:27px;height:27px;border-radius:50%;background:var(--blue);color:var(--panel);display:grid;place-items:center}.prints{position:absolute;inset:0 0 0 57%;pointer-events:none}.prints img{position:absolute;width:57%;height:86%;top:14%;object-fit:cover;object-position:center top;border:4px solid var(--panel);border-radius:6px;box-shadow:0 3px 10px #132d4038;background:var(--chip);transform:rotate(-9deg)}.prints img+img{left:44%;top:24%;transform:rotate(11deg)}
+label{display:block;margin-bottom:8px}textarea{display:block;width:100%;padding:14px;border-radius:13px;background:var(--panel);border:1px solid var(--line);min-height:145px}
+#card{display:grid;align-content:center;justify-items:center;gap:8px;height:auto;min-height:clamp(225px,50vh,390px);padding:18px 12px;background:linear-gradient(140deg,var(--panel),var(--wash));touch-action:none;user-select:none;-webkit-user-select:none}#card:active:not(:disabled){transform:none}#card img{width:100%;height:clamp(80px,28vh,235px);object-fit:contain}#card strong,#card .series{max-width:100%;white-space:normal;overflow-wrap:anywhere;text-align:center}#card strong{font-size:clamp(21px,6vw,29px);line-height:1.12}#card .series{font-size:1rem;font-weight:520;line-height:1.4;color:var(--muted)}#card .seal{font-size:50px;color:var(--blue)}.error{color:#b13e48}:root[data-theme=dark] .error{color:#ffa7ae}#app{animation:enter .23s ease-out}@keyframes enter{from{opacity:.65;transform:translateY(5px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+#language{margin-left:auto;max-width:36%;min-height:44px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:12px;padding:6px;font:inherit;font-size:14px}button#theme{margin-left:0}[hidden]{display:none!important}.stats{display:flex;gap:8px;margin:18px 0}.stat{flex:1;display:grid;align-content:center;min-width:0;background:var(--panel);border:1px solid var(--line);padding:10px 8px;border-radius:12px;text-align:center}.stat b{font-size:22px}.stat small{font-size:12px;color:var(--muted)}#stop{width:auto;margin:0 0 14px auto;padding:8px 14px;min-height:44px}dialog{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:20px;width:min(360px,90vw)}dialog::backdrop{background:#10182594}dialog h2{margin:0}main{padding-bottom:100px}.stats{padding:8px 3px;border:1px solid var(--line);border-radius:16px;background:var(--panel);box-shadow:0 4px 12px var(--shadow);gap:0}.stats .stat{border:0;border-radius:0;background:transparent;gap:2px;padding:4px}.stats .stat+.stat{border-left:1px solid var(--line)}.stat .count{display:flex;align-items:center;justify-content:center;gap:5px;color:var(--ink)}.stat svg{width:18px;height:18px;stroke:var(--blue);stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}.stat b{font-variant-numeric:tabular-nums}.history-row{padding:12px 0;border-top:1px solid var(--line)}.history-row summary{cursor:pointer;font-weight:650}.history-row time{display:block;font-size:.8rem;color:var(--muted)}.history-row p{margin:5px 0}#tabs{position:fixed;z-index:3;bottom:0;left:50%;transform:translateX(-50%);width:min(100%,540px);display:grid;grid-template-columns:repeat(4,1fr);gap:3px;background:var(--panel);border-top:1px solid var(--line);padding:5px 8px max(7px,env(safe-area-inset-bottom))}#tabs button{border:0;box-shadow:none;margin:0;padding:4px 0;border-radius:12px;font-size:12px;text-align:center;color:var(--muted)}#tabs span{display:block;font-size:19px}#tabs [aria-current=page]{background:var(--chip);color:var(--ink)}.deck-panel,.setting{background:var(--panel);border:1px solid var(--line);padding:14px;border-radius:15px;margin:14px 0}.setting{display:flex;align-items:center;justify-content:space-between}.setting button{width:48px}input,select{font:inherit;max-width:100%;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px}input,#app label select{display:block;width:100%;margin:4px 0 12px}#app li button{display:inline;width:auto;margin:4px;padding:2px 10px}header #language,header #theme{display:none}</style><main><header><span class="mark" aria-hidden="true">◈</span><b>Secret Frame</b><select id="language" aria-label="Тіл"><option value="kk">Қазақша</option><option value="ru">Русский</option><option value="en">English</option></select><button id="theme"  type="button" aria-label="Қараңғы тақырып" aria-pressed="false">☾</button></header><button id="stop" hidden></button><dialog id="exitBox"><h2></h2><p></p><button id="resume" autofocus></button><button id="quit"></button></dialog><section id="app"></section></main><nav id="tabs"></nav><script type="application/json" id="data">__DECK__</script><script>
+'use strict';
+const lexicon=__LANGUAGES__;
+const picker=document.querySelector('#language');
+let lang='kk';try{const stored=localStorage.getItem('sf-language');if(['kk','ru','en'].includes(stored))lang=stored}catch{}
+function tr(key,...values){const row=Object.hasOwnProperty.call(lexicon,key)?lexicon[key]:null;const text=lang==='kk'||!row?key:row[lang==='ru'?0:1];return text.replace(/\{(\d+)\}/g,(_,i)=>String(values[i]??''))}
+function languageLabels(){picker.value=lang;document.documentElement.lang=lang;picker.setAttribute('aria-label',tr('Тіл'));mode.setAttribute('aria-label',tr('Қараңғы тақырып'))}
+const mode=document.querySelector('#theme');
+function theme(dark){document.documentElement.dataset.theme=dark?'dark':'light';mode.setAttribute('aria-pressed',String(dark));mode.textContent=dark?'☀':'☾';document.querySelector('meta[name=theme-color]').content=dark?'#121018':'#f5fbff'}
+let saved=false;try{saved=localStorage.getItem('sf-theme')==='dark'}catch{}theme(saved);
+languageLabels();mode.onclick=()=>{const dark=document.documentElement.dataset.theme!=='dark';theme(dark);try{localStorage.setItem('sf-theme',dark?'dark':'light')}catch{}};
+const db=JSON.parse(document.querySelector('#data').textContent),people=new Map(db.characters.map(p=>[p.id,p])),app=document.querySelector('#app'),used=new Set();
+let deck,names=[],pair,odd,flip,cursor,seen=false,votes=[],state='home',candidate;
+const esc=x=>String(x).replace(/[&<>"']/g,t=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[t]));
+function button(text,fn,primary=false){const b=document.createElement('button');b.textContent=text;b.onclick=fn;if(primary)b.className='primary';app.append(b);return b}
+function page(s,title,body=''){state=s;navigation(s);stopControl.hidden=!['card','clues','ballot','confirm'].includes(s);stopControl.textContent=tr('Ойынды тоқтату');app.innerHTML='<h1>'+esc(title)+'</h1>'+body;window.scrollTo(0,0)}
+function home(){
+ const totals=[[new Set(db.pairs.map(p=>p.deck)).size,'Колодалар'],[db.pairs.length,'Жұптар'],[db.characters.length,'Кейіпкерлер']];
+ const marks=['<rect x="6" y="4" width="10" height="12" rx="2"/><path d="M4 8v9a2 2 0 0 0 2 2h7"/>','<path d="M8 13l5-5m-2-2 2-2a4 4 0 0 1 6 6l-3 3M9 15l-2 2a4 4 0 0 1-6-6l3-3"/>','<circle cx="10" cy="7" r="3"/><path d="M3 18c0-7 14-7 14 0"/>'];
+ const stats=totals.map(([n,label],i)=>'<div class="stat"><span class="count"><svg viewBox="0 0 22 22" aria-hidden="true">'+marks[i]+'</svg><b>'+n+'</b></span><small>'+esc(tr(label))+'</small></div>').join('');
+ page('home',tr('Басты бет'),'<div class="stats">'+stats+'</div><h2>'+esc(tr('Колода таңда'))+'</h2>');
+ for(const [d,ids] of [['Naruto Only',['Naruto / Наруто','Naruto / Гаара']],['Anime Mix',['Chainsaw Man / Макима','Kakegurui / Юмеко Джабами']]]){
+ const btn=button(tr(d),()=>setup(d));btn.className='deck';btn.innerHTML='<span class="info"><strong>'+tr(d)+'</strong><small>'+tr('{0} жұп',db.pairs.filter(p=>p.deck===d).length)+'</small><span class="arrow" aria-hidden="true">→</span></span><span class="prints" aria-hidden="true">'+ids.map(id=>'<img alt="" src="'+esc(people.get(id).image)+'">').join('')+'</span>';
+}}
+
+function setup(d){deck=d;page('setup',deckTitle(d),'<label for="names">'+esc(tr('3–8 ойыншы. Әр есімді бөлек жолға жаз.'))+'</label><textarea id="names" placeholder="Самира\nДәурен\nАружан"></textarea><p class="error" role="alert"></p>');const area=document.querySelector('textarea');area.placeholder=lang==='en'?'Samira\nDauren\nAruzhan':lang==='ru'?'Самира\nДаурен\nАружан':'Самира\nДәурен\nАружан';area.value=names.join('\n');button(tr('Ойынды бастау'),()=>{const n=area.value.trim().split('\n').map(x=>x.trim());if(n.length<3||n.length>8||n.some(x=>!x)||new Set(n.map(x=>x.toLowerCase())).size!==n.length){document.querySelector('.error').textContent=tr('3–8 қайталанбайтын есім керек.');return}names=n;start()},true);button(tr('Колодаға оралу'),home)}
+function rand(n){const u=new Uint32Array(1);crypto.getRandomValues(u);return Math.floor(u[0]/4294967296*n)}
+let rotation;
+try {rotation=JSON.parse(localStorage.getItem('sf-rotation'))} catch {}
+function nextOdd(players){
+ const ids=players.map(n=>n.trim().toLowerCase());
+ const roster=JSON.stringify([...ids].sort());
+ if(rotation?.roster!==roster||!Array.isArray(rotation.used)) rotation={roster,used:[],last:null};
+ if(ids.every(id=>rotation.used.includes(id))) rotation.used=[];
+ const eligible=ids.filter(id=>!rotation.used.includes(id)&&id!==rotation.last);
+ const chosen=eligible[rand(eligible.length)];
+ rotation.used.push(chosen);rotation.last=chosen;
+ try{localStorage.setItem('sf-rotation',JSON.stringify(rotation))}catch{}
+ return ids.indexOf(chosen);
+}
+function start(){let all=pool(deck),rest=all.filter(p=>!used.has(p.id));if(!rest.length){all.forEach(p=>used.delete(p.id));rest=all}pair=rest[rand(rest.length)];used.add(pair.id);odd=nextOdd(names);flip=rand(2);cursor=0;votes=[];handoff()}
+function hide(){const c=document.querySelector('#card');if(c)c.innerHTML='<span class="seal" aria-hidden="true">◈</span><strong>'+esc(tr('Басып ұстап тұр'))+'</strong>';const n=document.querySelector('#next');if(n)n.disabled=!seen}
+function handoff(){seen=false;page('card',names[cursor],'<p>'+esc(tr('Телефонды тек осы ойыншы көрсін.'))+'</p><button id="card" aria-label="'+esc(tr('Құпия карточка'))+'"></button>');const c=document.querySelector('#card');
+function show(){seen=true;const p=people.get(((cursor===odd)!==Boolean(flip))?pair.b:pair.a);c.innerHTML=(p.image?'<img draggable="false" alt="" src="'+esc(p.image)+'">':'<span class="seal">◈</span>')+'<strong>'+esc(personText(p,'name'))+'</strong><span class="series">'+esc(personText(p,'series'))+'</span>';document.querySelector('#next').disabled=true}
+c.oncontextmenu=e=>e.preventDefault();c.onpointerdown=e=>{e.preventDefault();c.setPointerCapture(e.pointerId);show()};c.onpointerup=c.onpointercancel=c.onlostpointercapture=hide;c.onkeydown=e=>{if((e.key===' '||e.key==='Enter')&&!e.repeat){e.preventDefault();show()}};c.onkeyup=hide;
+const n=button(tr('Көрдім · келесі ойыншы'),()=>{if(!seen)return;if(++cursor<names.length)handoff();else clues()},true);n.id='next';hide()}
+window.addEventListener('blur',hide);document.addEventListener('visibilitychange',()=>{if(document.hidden)hide()});
+function clues(){page('clues',tr('Ишара айтыңдар'),'<p>'+esc(tr('Әркім өз кейіпкеріне сай бір сөйлем айтады. Есім, сыртқы келбет және техника атауы құпия.'))+'</p>');button(tr('Дауыс беруге көшу'),()=>{cursor=0;ballot()},true)}
+function ballot(){page('ballot',tr('{0} дауыс береді',names[cursor]),'<p>'+esc(tr('Қай ойыншыға өзгеше кейіпкер түсті?'))+'</p>');names.forEach((n,i)=>{if(i!==cursor)button(n,()=>checkVote(i))})}
+function checkVote(i){candidate=i;page('confirm',tr('{0} үшін бе?',names[i]));button(tr('Дауысымды растау'),()=>{votes.push(candidate);if(++cursor===names.length){saveResult();result()}else ballot()},true);button(tr('Қайта таңдау'),ballot)}
+function majorityWon(){
+ const counts=names.map((_,i)=>votes.filter(v=>v===i).length),top=Math.max(...counts);
+ return counts[odd]===top&&counts.filter(c=>c===top).length===1;
+}
+function saveResult(){
+ const snapshot=id=>{const c=people.get(id);return {id:c.id,name:c.name}};
+ const custom=myDecks.find(d=>d.id===deck);
+ const entry={when:Date.now(),deck:custom?.title??deck,custom:!!custom,win:majorityWon(),odd:names[odd],a:snapshot(pair.a),b:snapshot(pair.b)};
+ profile.history=[entry,...(profile.history??[])];profile.rounds++;
+ localStorage.setItem('sf-player-profile',JSON.stringify(profile));
+}
+function result(){const win=majorityWon();
+page('result',win?tr('Көпшілік тапты!'):tr('Жасырын ойыншы жеңді!'), '<p>'+esc(tr('Өзгеше карта'))+' · <b>'+esc(names[odd])+'</b>.</p><h2>'+esc(personText(people.get(pair.a),'name'))+' ↔ '+esc(personText(people.get(pair.b),'name'))+'</h2><p>'+esc(tr(pair.hook))+'</p><p>'+esc(tr(pair.contrast))+'</p>');button(tr('Тағы бір раунд'),start,true);button(tr('Колода таңдау'),home)}
+const stopControl=document.querySelector('#stop'),exitBox=document.querySelector('#exitBox');
+function stopRound(){
+ hide();if(exitBox.open)return;
+ exitBox.querySelector('h2').textContent=tr('Раундты тоқтатамыз ба?');
+ exitBox.querySelector('p').textContent=tr('Осы раунд аяқталып, басты бет ашылады.');
+ document.querySelector('#resume').textContent=tr('Ойынды жалғастыру');
+ document.querySelector('#quit').textContent=tr('Ойынды тоқтату');
+ exitBox.showModal();
+}
+stopControl.onclick=stopRound;
+document.querySelector('#resume').onclick=()=>exitBox.close();
+document.querySelector('#quit').onclick=()=>{exitBox.close();votes=[];seen=false;candidate=null;pair=null;home()};
+window.onGameBack=()=>{if(exitBox.open){exitBox.close();return true}if(!stopControl.hidden){stopRound();return true}if(state==='editor'){decks();return true}if(state!=='home'){home();return true}return false};
+picker.onchange=()=>{const draft=document.querySelector('textarea')?.value;const wasSeen=seen;lang=picker.value;try{localStorage.setItem('sf-language',lang)}catch{}languageLabels();
+ switch(state){case 'settings':settingsPage();break;case 'setup':setup(deck);document.querySelector('textarea').value=draft??'';break;case 'card':handoff();seen=wasSeen;hide();break;case 'clues':clues();break;case 'ballot':ballot();break;case 'confirm':checkVote(candidate);break;case 'result':result();break;default:home()}}
+const tabKeys=['Ойын','Колодалар','Профиль','Баптаулар'];
+const icons=['🎮','🃏','👤','⚙'];
+const nav=document.querySelector('#tabs');
+function read(key,fallback){try{return JSON.parse(localStorage.getItem(key))??fallback}catch{return fallback}}
+const myDecks=read('sf-custom-decks',[]);
+const profile=read('sf-player-profile',{name:'',rounds:0});
+function registerDeck(d){
+ for(const c of d.characters)people.set(c.id,c);
+}
+myDecks.forEach(registerDeck);
+function deckTitle(id){return myDecks.find(d=>d.id===id)?.title??tr(id)}
+function pool(id){return myDecks.find(d=>d.id===id)?.pairs??db.pairs.filter(p=>p.deck===id)}
+function personText(p,field){return p.id.startsWith('user-')?p[field]:tr(p[field])}
+function navigation(screen){
+ const index=['home','decks','profile','settings'].indexOf(screen);
+ nav.hidden=index<0;nav.replaceChildren();
+ if(index<0)return;
+ [home,decks,profilePage,settingsPage].forEach((open,i)=>{
+  const b=document.createElement('button');b.type='button';b.setAttribute('aria-current',i===index?'page':'false');
+  b.innerHTML='<span aria-hidden="true">'+icons[i]+'</span>'+esc(tr(tabKeys[i]));b.onclick=open;nav.append(b);
+ });
+}
+function profilePage(){
+ page('profile',tr('Профиль'),'<label for="nickname">'+esc(tr('Атың'))+'</label><input id="nickname" maxlength="50"><p id="message" role="status"></p>');
+ document.querySelector('#nickname').value=profile.name;
+ button(tr('Сақтау'),()=>{profile.name=document.querySelector('#nickname').value.trim();localStorage.setItem('sf-player-profile',JSON.stringify(profile));document.querySelector('#message').textContent=tr('Сақталды')},true);
+ const summary=document.createElement('p');summary.textContent=tr('Аяқталған раундтар')+' · '+profile.rounds;app.append(summary);
+ const heading=document.createElement('h2');heading.textContent=tr('Ойын тарихы');app.append(heading);
+ if(!profile.history?.length){const empty=document.createElement('small');empty.textContent=tr('Алғашқы раундты аяқтағанда нәтиже осында шығады.');app.append(empty)}
+ for(const r of profile.history??[]){
+  const row=document.createElement('details');row.className='history-row';
+  const head=document.createElement('summary');head.textContent=(r.custom?r.deck:tr(r.deck))+' · '+tr(r.win?'Көпшілік тапты!':'Жасырын ойыншы жеңді!');
+  const time=document.createElement('time');time.dateTime=new Date(r.when).toISOString();time.textContent=new Date(r.when).toLocaleString(lang,{year:'numeric',month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'});
+  head.append(time);row.append(head);
+  for(const text of [tr('Өзгеше карточка: {0}',r.odd),personText(r.a,'name')+' ↔ '+personText(r.b,'name')]){
+   const line=document.createElement('p');line.textContent=text;row.append(line);
+  }app.append(row);
+ }
+
+}
+function settingsPage(){
+ page('settings',tr('Баптаулар'));
+ for(const [key,control] of [['Тіл',picker],['Қараңғы тақырып',mode]]){
+  const row=document.createElement('label');row.className='setting';row.append(document.createTextNode(tr(key)),control);app.append(row);
+ }
+}
+function decks(){
+ page('decks',tr('Менің колодаларым'));
+ button(tr('Колода жасау'),()=>editor(),true);
+ for(const d of myDecks){
+  const panel=document.createElement('section');panel.className='deck-panel';
+  const h=document.createElement('h2');h.textContent=d.title;panel.append(h);
+  const info=document.createElement('small');info.textContent=tr('{0} жұп',d.pairs.length);panel.append(info);
+  for(const [key,run] of [['Ойнау',()=>setup(d.id)],['Өзгерту',()=>editor(d)]]){
+   const b=document.createElement('button');b.textContent=tr(key);b.onclick=run;panel.append(b);
+  }app.append(panel);
+ }
+}
+let draft=null;
+function newId(){const bytes=new Uint32Array(4);crypto.getRandomValues(bytes);return 'user-'+Array.from(bytes,x=>x.toString(16).padStart(8,'0')).join('')}
+function editor(original){
+ draft=original?JSON.parse(JSON.stringify(original)):{id:newId(),title:'',characters:[],pairs:[]};
+ renderEditor();
+}
+function field(label,id,limit){return '<label for="'+id+'">'+esc(tr(label))+'</label><input id="'+id+'" maxlength="'+limit+'">'}
+function renderEditor(){
+ page('editor',tr('Колода редакторы'),field('Атауы','deck-title',80)+'<section class="deck-panel"><h2>'+esc(tr('Жаңа кейіпкер'))+'</h2>'+field('Кейіпкердің аты','char-name',70)+field('Аниме немесе әлем','char-series',70)+'<button id="add-char">'+esc(tr('Кейіпкерді қосу'))+'</button></section><p class="error" role="status"></p>');
+ const msg=text=>document.querySelector('.error').textContent=tr(text);
+ const title=document.querySelector('#deck-title');title.value=draft.title;title.oninput=()=>draft.title=title.value;
+ const choices=new Map([...db.characters,...myDecks.flatMap(d=>d.characters),...draft.characters].map(c=>[c.id,c]));
+ const selects=[];
+ function refresh(selected){for(const select of selects){const prev=select.value;select.replaceChildren(new Option(tr('Кейіпкерді таңда'),''));for(const c of choices.values())select.add(new Option(personText(c,'name')+' · '+personText(c,'series'),c.id));select.value=prev}if(selected){const target=selects.find(x=>!x.value);if(target)target.value=selected}}
+ for(const label of ['Бірінші кейіпкер','Екінші кейіпкер']){
+  const l=document.createElement('label');l.textContent=tr(label);const x=document.createElement('select');l.append(x);selects.push(x);app.append(l);
+ }
+ refresh();
+ document.querySelector('#add-char').onclick=()=>{
+  const n=document.querySelector('#char-name'),s=document.querySelector('#char-series');
+  const name=n.value.trim(),series=s.value.trim();if(!name||!series){msg('Аты мен әлемін енгіз.');return}
+  const match=[...choices.values()].find(c=>personText(c,'name').toLowerCase()===name.toLowerCase()&&personText(c,'series').toLowerCase()===series.toLowerCase());
+  const c=match??{id:newId(),name,series};if(!match){draft.characters.push(c);choices.set(c.id,c)}refresh(c.id);n.value='';s.value='';msg('Кейіпкер қосылды');
+ };
+ const list=document.createElement('ul');
+ function refreshPairs(){list.replaceChildren();for(const pair of draft.pairs){
+ const item=document.createElement('li');item.textContent=[pair.a,pair.b].map(id=>personText(choices.get(id),'name')).join(' ↔ ');
+ const rm=document.createElement('button');rm.textContent='×';rm.setAttribute('aria-label',tr('Өшіру'));rm.onclick=()=>{draft.pairs=draft.pairs.filter(x=>x.id!==pair.id);refreshPairs()};item.append(rm);list.append(item);
+ }}
+ button(tr('Жұп қосу'),()=>{const [a,b]=selects.map(x=>x.value);if(!a||!b||a===b||draft.pairs.some(p=>[p.a,p.b].includes(a)&&[p.a,p.b].includes(b))){msg('Екі бөлек кейіпкер таңда. Жұп қайталанбауы керек.');return}
+ for(const id of [a,b])if(id.startsWith('user-')&&!draft.characters.some(c=>c.id===id))draft.characters.push(choices.get(id));
+ draft.pairs.push({id:newId(),deck:draft.id,a,b,hook:'Авторлық жұп',contrast:''});selects.forEach(x=>x.value='');msg('');refreshPairs();
+ });app.append(list);refreshPairs();
+ button(tr('Сақтау'),()=>{if(!draft.title.trim()||!draft.pairs.length){msg('Атау жазып, кемінде бір жұп таңда.');return}
+ draft.title=draft.title.trim();const next=[...myDecks.filter(d=>d.id!==draft.id),draft];try{localStorage.setItem('sf-custom-decks',JSON.stringify(next))}catch{msg('Сақтау мүмкін болмады');return}myDecks.splice(0,myDecks.length,...next);registerDeck(draft);draft=null;decks();
+ },true);button(tr('Болдырмау'),decks);
+}
+
+home()
+</script></html>

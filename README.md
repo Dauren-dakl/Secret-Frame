@@ -61,7 +61,7 @@ Set `storeFile`, `keyAlias`, `storePassword` and `keyPassword` in a local `andro
 flutter build apk --release --target-platform android-arm64 --split-per-abi --obfuscate --split-debug-info=build/symbols/v1.1.0 --dart-define-from-file=env/demo.json
 ```
 
-The exam APK was signed with a temporary exam certificate. [APK verification](docs/release/apk-verification.txt) and the [ARM64 symbols](docs/release/Secret_Frame_v1.1.0_arm64_symbols.zip) accompany the build.
+The exam APK was signed with a temporary exam certificate. [APK verification](docs/release/apk-verification.txt) records its checksum and certificate. The matching ARM64 symbols are packaged with the original submission files.
 
 For a live-service build, use a private environment JSON with `USE_FAKES` set to false, `ENV` set to production, and `COLLECTION_URL` set to the deployed HTTPS endpoint.
 

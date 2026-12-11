@@ -1,0 +1,10 @@
+Secret_Frame_v1.1.0_arm64.apk
+SHA-256: f1e290fe6594b37e5ac95445dbbe7133e1f7dc243d7eb7c528d5123fa9c6aa01
+package: name='kz.samira.secretframe' versionCode='2002' versionName='1.1.0' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+targetSdkVersion:'35'
+native-code: 'arm64-v8a'
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Signer #1 certificate DN: CN=Secret Frame Exam Build
+Signer #1 certificate SHA-256 digest: 3976afe45e4541bdcde2a73321cd499ca50df6cc37fa2144d23f1cf620b5570a

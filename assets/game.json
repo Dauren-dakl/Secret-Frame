@@ -1,0 +1,3104 @@
+{
+  "characters": [
+    {
+      "id": "Naruto / Ао",
+      "name": "Ао",
+      "series": "Naruto",
+      "image": "assets/characters/000.webp"
+    },
+    {
+      "id": "Naruto / Какаши",
+      "name": "Какаши",
+      "series": "Naruto",
+      "image": "assets/characters/001.webp"
+    },
+    {
+      "id": "Naruto / Данзо",
+      "name": "Данзо",
+      "series": "Naruto",
+      "image": "assets/characters/002.webp"
+    },
+    {
+      "id": "Naruto / Итачи",
+      "name": "Итачи",
+      "series": "Naruto",
+      "image": "assets/characters/003.webp"
+    },
+    {
+      "id": "Naruto / Обито",
+      "name": "Обито",
+      "series": "Naruto",
+      "image": "assets/characters/004.webp"
+    },
+    {
+      "id": "Naruto / Нагато",
+      "name": "Нагато",
+      "series": "Naruto",
+      "image": "assets/characters/005.webp"
+    },
+    {
+      "id": "Naruto / Мадара",
+      "name": "Мадара",
+      "series": "Naruto",
+      "image": "assets/characters/006.webp"
+    },
+    {
+      "id": "Naruto / Яхико",
+      "name": "Яхико",
+      "series": "Naruto",
+      "image": "assets/characters/007.webp"
+    },
+    {
+      "id": "Naruto / Рин",
+      "name": "Рин",
+      "series": "Naruto",
+      "image": "assets/characters/008.webp"
+    },
+    {
+      "id": "Naruto / Дан Като",
+      "name": "Дан Като",
+      "series": "Naruto",
+      "image": "assets/characters/009.webp"
+    },
+    {
+      "id": "Naruto / Үшінші Кадзэкагэ",
+      "name": "Үшінші Кадзэкагэ",
+      "series": "Naruto",
+      "image": "assets/characters/010.webp"
+    },
+    {
+      "id": "Naruto / Сасори",
+      "name": "Сасори",
+      "series": "Naruto",
+      "image": "assets/characters/011.webp"
+    },
+    {
+      "id": "Naruto / Хаширама",
+      "name": "Хаширама",
+      "series": "Naruto",
+      "image": "assets/characters/012.webp"
+    },
+    {
+      "id": "Naruto / Кимимаро",
+      "name": "Кимимаро",
+      "series": "Naruto",
+      "image": "assets/characters/013.webp"
+    },
+    {
+      "id": "Naruto / Муу",
+      "name": "Муу",
+      "series": "Naruto",
+      "image": "assets/characters/014.webp"
+    },
+    {
+      "id": "Naruto / Гэнгэцу Ходзуки",
+      "name": "Гэнгэцу Ходзуки",
+      "series": "Naruto",
+      "image": "assets/characters/015.webp"
+    },
+    {
+      "id": "Naruto / Раса",
+      "name": "Раса",
+      "series": "Naruto",
+      "image": "assets/characters/016.webp"
+    },
+    {
+      "id": "Naruto / Үшінші Райкагэ",
+      "name": "Үшінші Райкагэ",
+      "series": "Naruto",
+      "image": "assets/characters/017.webp"
+    },
+    {
+      "id": "Naruto / Гари",
+      "name": "Гари",
+      "series": "Naruto",
+      "image": "assets/characters/018.webp"
+    },
+    {
+      "id": "Naruto / Пакура",
+      "name": "Пакура",
+      "series": "Naruto",
+      "image": "assets/characters/019.webp"
+    },
+    {
+      "id": "Naruto / Ханзо",
+      "name": "Ханзо",
+      "series": "Naruto",
+      "image": "assets/characters/020.webp"
+    },
+    {
+      "id": "Naruto / Хиаши",
+      "name": "Хиаши",
+      "series": "Naruto",
+      "image": "assets/characters/021.webp"
+    },
+    {
+      "id": "Naruto / Хизаши",
+      "name": "Хизаши",
+      "series": "Naruto",
+      "image": "assets/characters/022.webp"
+    },
+    {
+      "id": "Naruto / Фугаку",
+      "name": "Фугаку",
+      "series": "Naruto",
+      "image": "assets/characters/023.webp"
+    },
+    {
+      "id": "Naruto / Шисуи",
+      "name": "Шисуи",
+      "series": "Naruto",
+      "image": "assets/characters/024.webp"
+    },
+    {
+      "id": "Naruto / Конан",
+      "name": "Конан",
+      "series": "Naruto",
+      "image": "assets/characters/025.webp"
+    },
+    {
+      "id": "Naruto / Шикамару",
+      "name": "Шикамару",
+      "series": "Naruto",
+      "image": "assets/characters/026.webp"
+    },
+    {
+      "id": "Naruto / Минато",
+      "name": "Минато",
+      "series": "Naruto",
+      "image": "assets/characters/027.webp"
+    },
+    {
+      "id": "Naruto / Канкуро",
+      "name": "Канкуро",
+      "series": "Naruto",
+      "image": "assets/characters/028.webp"
+    },
+    {
+      "id": "Naruto / Тэн-Тэн",
+      "name": "Тэн-Тэн",
+      "series": "Naruto",
+      "image": "assets/characters/029.webp"
+    },
+    {
+      "id": "Naruto / Кабуто",
+      "name": "Кабуто",
+      "series": "Naruto",
+      "image": "assets/characters/030.webp"
+    },
+    {
+      "id": "Naruto / Джирайя",
+      "name": "Джирайя",
+      "series": "Naruto",
+      "image": "assets/characters/031.webp"
+    },
+    {
+      "id": "Naruto / Хирузен",
+      "name": "Хирузен",
+      "series": "Naruto",
+      "image": "assets/characters/032.webp"
+    },
+    {
+      "id": "Naruto / Орочимару",
+      "name": "Орочимару",
+      "series": "Naruto",
+      "image": "assets/characters/033.webp"
+    },
+    {
+      "id": "Naruto / Асума",
+      "name": "Асума",
+      "series": "Naruto",
+      "image": "assets/characters/034.webp"
+    },
+    {
+      "id": "Naruto / Мито",
+      "name": "Мито",
+      "series": "Naruto",
+      "image": "assets/characters/035.webp"
+    },
+    {
+      "id": "Naruto / Кушина",
+      "name": "Кушина",
+      "series": "Naruto",
+      "image": "assets/characters/036.webp"
+    },
+    {
+      "id": "Naruto / Наруто",
+      "name": "Наруто",
+      "series": "Naruto",
+      "image": "assets/characters/037.webp"
+    },
+    {
+      "id": "Naruto / Гаара",
+      "name": "Гаара",
+      "series": "Naruto",
+      "image": "assets/characters/038.webp"
+    },
+    {
+      "id": "Naruto / Киллер Би",
+      "name": "Киллер Би",
+      "series": "Naruto",
+      "image": "assets/characters/039.webp"
+    },
+    {
+      "id": "Naruto / Югито",
+      "name": "Югито",
+      "series": "Naruto",
+      "image": "assets/characters/040.webp"
+    },
+    {
+      "id": "Naruto / Утаката",
+      "name": "Утаката",
+      "series": "Naruto",
+      "image": "assets/characters/041.webp"
+    },
+    {
+      "id": "Naruto / Ягура",
+      "name": "Ягура",
+      "series": "Naruto",
+      "image": "assets/characters/042.webp"
+    },
+    {
+      "id": "Naruto / Роши",
+      "name": "Роши",
+      "series": "Naruto",
+      "image": "assets/characters/043.webp"
+    },
+    {
+      "id": "Naruto / Хан",
+      "name": "Хан",
+      "series": "Naruto",
+      "image": "assets/characters/044.webp"
+    },
+    {
+      "id": "Naruto / Шино",
+      "name": "Шино",
+      "series": "Naruto",
+      "image": "assets/characters/045.webp"
+    },
+    {
+      "id": "Naruto / Торунэ",
+      "name": "Торунэ",
+      "series": "Naruto",
+      "image": "assets/characters/046.webp"
+    },
+    {
+      "id": "Naruto / Джүго",
+      "name": "Джүго",
+      "series": "Naruto",
+      "image": "assets/characters/047.webp"
+    },
+    {
+      "id": "Naruto / Суйгэцу",
+      "name": "Суйгэцу",
+      "series": "Naruto",
+      "image": "assets/characters/048.webp"
+    },
+    {
+      "id": "Naruto / Сакон",
+      "name": "Сакон",
+      "series": "Naruto",
+      "image": "assets/characters/049.webp"
+    },
+    {
+      "id": "Naruto / Кидомару",
+      "name": "Кидомару",
+      "series": "Naruto",
+      "image": "assets/characters/050.webp"
+    },
+    {
+      "id": "Naruto / Чоджи",
+      "name": "Чоджи",
+      "series": "Naruto",
+      "image": "assets/characters/051.webp"
+    },
+    {
+      "id": "Naruto / Забуза",
+      "name": "Забуза",
+      "series": "Naruto",
+      "image": "assets/characters/052.webp"
+    },
+    {
+      "id": "Naruto / Дейдара",
+      "name": "Дейдара",
+      "series": "Naruto",
+      "image": "assets/characters/053.webp"
+    },
+    {
+      "id": "Naruto / Чиё",
+      "name": "Чиё",
+      "series": "Naruto",
+      "image": "assets/characters/054.webp"
+    },
+    {
+      "id": "Naruto / Хаку",
+      "name": "Хаку",
+      "series": "Naruto",
+      "image": "assets/characters/055.webp"
+    },
+    {
+      "id": "Naruto / Нэджи",
+      "name": "Нэджи",
+      "series": "Naruto",
+      "image": "assets/characters/056.webp"
+    },
+    {
+      "id": "Naruto / Ирука",
+      "name": "Ирука",
+      "series": "Naruto",
+      "image": "assets/characters/057.webp"
+    },
+    {
+      "id": "Naruto / Гай",
+      "name": "Гай",
+      "series": "Naruto",
+      "image": "assets/characters/058.webp"
+    },
+    {
+      "id": "Chainsaw Man / Макима",
+      "name": "Макима",
+      "series": "Chainsaw Man",
+      "image": "assets/characters/059.webp"
+    },
+    {
+      "id": "Kakegurui / Юмеко Джабами",
+      "name": "Юмеко Джабами",
+      "series": "Kakegurui",
+      "image": "assets/characters/060.webp"
+    },
+    {
+      "id": "Death Note / Лоулайт L",
+      "name": "Лоулайт L",
+      "series": "Death Note",
+      "image": "assets/characters/061.webp"
+    },
+    {
+      "id": "The Promised Neverland / Норман",
+      "name": "Норман",
+      "series": "The Promised Neverland",
+      "image": "assets/characters/062.webp"
+    },
+    {
+      "id": "Hunter × Hunter / Курапика",
+      "name": "Курапика",
+      "series": "Hunter × Hunter",
+      "image": "assets/characters/063.webp"
+    },
+    {
+      "id": "Attack on Titan / Армин Арлерт",
+      "name": "Армин Арлерт",
+      "series": "Attack on Titan",
+      "image": "assets/characters/064.webp"
+    },
+    {
+      "id": "Chainsaw Man / Дэндзи",
+      "name": "Дэндзи",
+      "series": "Chainsaw Man",
+      "image": "assets/characters/065.webp"
+    },
+    {
+      "id": "Kaiju No. 8 / Кафка Хибино",
+      "name": "Кафка Хибино",
+      "series": "Kaiju No. 8",
+      "image": "assets/characters/066.webp"
+    },
+    {
+      "id": "Attack on Titan / Эрен Йегер",
+      "name": "Эрен Йегер",
+      "series": "Attack on Titan",
+      "image": "assets/characters/067.webp"
+    },
+    {
+      "id": "Dororo / Хяккимару",
+      "name": "Хяккимару",
+      "series": "Dororo",
+      "image": "assets/characters/068.webp"
+    },
+    {
+      "id": "Rascal Does Not Dream / Сакута Адзусагава",
+      "name": "Сакута Адзусагава",
+      "series": "Rascal Does Not Dream",
+      "image": "assets/characters/069.webp"
+    },
+    {
+      "id": "Food Wars! / Сома Юкихира",
+      "name": "Сома Юкихира",
+      "series": "Food Wars!",
+      "image": "assets/characters/070.webp"
+    },
+    {
+      "id": "Baki / Баки Ханма",
+      "name": "Баки Ханма",
+      "series": "Baki",
+      "image": "assets/characters/071.webp"
+    },
+    {
+      "id": "My Hero Academia / Шото Тодороки",
+      "name": "Шото Тодороки",
+      "series": "My Hero Academia",
+      "image": "assets/characters/072.webp"
+    },
+    {
+      "id": "Avatar: The Last Airbender / Зуко",
+      "name": "Зуко",
+      "series": "Avatar: The Last Airbender",
+      "image": "assets/characters/073.webp"
+    },
+    {
+      "id": "Food Wars! / Эрина Накири",
+      "name": "Эрина Накири",
+      "series": "Food Wars!",
+      "image": "assets/characters/074.webp"
+    },
+    {
+      "id": "Black Clover / Ноэль Сильва",
+      "name": "Ноэль Сильва",
+      "series": "Black Clover",
+      "image": "assets/characters/075.webp"
+    },
+    {
+      "id": "Death Note / Лайт Ягами",
+      "name": "Лайт Ягами",
+      "series": "Death Note",
+      "image": "assets/characters/076.webp"
+    },
+    {
+      "id": "The Case Study of Vanitas / Ванитас",
+      "name": "Ванитас",
+      "series": "The Case Study of Vanitas",
+      "image": "assets/characters/077.webp"
+    },
+    {
+      "id": "Your Name / Таки Татибана",
+      "name": "Таки Татибана",
+      "series": "Your Name",
+      "image": "assets/characters/078.webp"
+    },
+    {
+      "id": "Your Name / Мицуха Миямидзу",
+      "name": "Мицуха Миямидзу",
+      "series": "Your Name",
+      "image": "assets/characters/079.webp"
+    },
+    {
+      "id": "Toilet-bound Hanako-kun / Нэнэ Ясиро",
+      "name": "Нэнэ Ясиро",
+      "series": "Toilet-bound Hanako-kun",
+      "image": "assets/characters/080.webp"
+    },
+    {
+      "id": "Violet Evergarden / Вайолет Эвергарден",
+      "name": "Вайолет Эвергарден",
+      "series": "Violet Evergarden",
+      "image": "assets/characters/081.webp"
+    },
+    {
+      "id": "Violet Evergarden / Клара Магнолия",
+      "name": "Клара Магнолия",
+      "series": "Violet Evergarden",
+      "image": "assets/characters/082.webp"
+    },
+    {
+      "id": "One Piece / Нико Робин",
+      "name": "Нико Робин",
+      "series": "One Piece",
+      "image": "assets/characters/083.webp"
+    },
+    {
+      "id": "Attack on Titan / Гриша Йегер",
+      "name": "Гриша Йегер",
+      "series": "Attack on Titan",
+      "image": "assets/characters/084.webp"
+    },
+    {
+      "id": "Attack on Titan / Микаса Аккерман",
+      "name": "Микаса Аккерман",
+      "series": "Attack on Titan",
+      "image": "assets/characters/085.webp"
+    },
+    {
+      "id": "Tokyo Ghoul / Тоука Кирисима",
+      "name": "Тоука Кирисима",
+      "series": "Tokyo Ghoul",
+      "image": "assets/characters/086.webp"
+    },
+    {
+      "id": "Hunter × Hunter / Киллуа Золдик",
+      "name": "Киллуа Золдик",
+      "series": "Hunter × Hunter",
+      "image": "assets/characters/087.webp"
+    },
+    {
+      "id": "Toilet-bound Hanako-kun / Юги Аманэ",
+      "name": "Юги Аманэ",
+      "series": "Toilet-bound Hanako-kun",
+      "image": "assets/characters/088.webp"
+    },
+    {
+      "id": "One Piece / Санджи",
+      "name": "Санджи",
+      "series": "One Piece",
+      "image": "assets/characters/089.webp"
+    },
+    {
+      "id": "Attack on Titan / Райнер Браун",
+      "name": "Райнер Браун",
+      "series": "Attack on Titan",
+      "image": "assets/characters/090.webp"
+    },
+    {
+      "id": "Tokyo Ghoul / Хайсэ Сасаки",
+      "name": "Хайсэ Сасаки",
+      "series": "Tokyo Ghoul",
+      "image": "assets/characters/091.webp"
+    },
+    {
+      "id": "Black Clover / Грэй",
+      "name": "Грэй",
+      "series": "Black Clover",
+      "image": "assets/characters/092.webp"
+    },
+    {
+      "id": "My Hero Academia / Шинсо Хитоси",
+      "name": "Шинсо Хитоси",
+      "series": "My Hero Academia",
+      "image": "assets/characters/093.webp"
+    },
+    {
+      "id": "Hunter × Hunter / Гон Фрикс",
+      "name": "Гон Фрикс",
+      "series": "Hunter × Hunter",
+      "image": "assets/characters/094.webp"
+    },
+    {
+      "id": "My Hero Academia / Идзуку Мидория",
+      "name": "Идзуку Мидория",
+      "series": "My Hero Academia",
+      "image": "assets/characters/095.webp"
+    },
+    {
+      "id": "Chainsaw Man / Аки Хаякава",
+      "name": "Аки Хаякава",
+      "series": "Chainsaw Man",
+      "image": "assets/characters/096.webp"
+    },
+    {
+      "id": "Demon Slayer / Тандзиро Камадо",
+      "name": "Тандзиро Камадо",
+      "series": "Demon Slayer",
+      "image": "assets/characters/097.webp"
+    },
+    {
+      "id": "Avatar: The Last Airbender / Аанг",
+      "name": "Аанг",
+      "series": "Avatar: The Last Airbender",
+      "image": "assets/characters/098.webp"
+    },
+    {
+      "id": "Kaiju No. 8 / Кикору Синомия",
+      "name": "Кикору Синомия",
+      "series": "Kaiju No. 8",
+      "image": "assets/characters/099.webp"
+    },
+    {
+      "id": "My Hero Academia / Мирио Тогата",
+      "name": "Мирио Тогата",
+      "series": "My Hero Academia",
+      "image": "assets/characters/100.webp"
+    },
+    {
+      "id": "Food Wars! / Мэгуми Тадокоро",
+      "name": "Мэгуми Тадокоро",
+      "series": "Food Wars!",
+      "image": "assets/characters/101.webp"
+    },
+    {
+      "id": "Avatar: The Last Airbender / Тофф Бейфонг",
+      "name": "Тофф Бейфонг",
+      "series": "Avatar: The Last Airbender",
+      "image": "assets/characters/102.webp"
+    },
+    {
+      "id": "Dororo / Дороро",
+      "name": "Дороро",
+      "series": "Dororo",
+      "image": "assets/characters/103.webp"
+    },
+    {
+      "id": "Demon Slayer / Зэницу Агацума",
+      "name": "Зэницу Агацума",
+      "series": "Demon Slayer",
+      "image": "assets/characters/104.webp"
+    },
+    {
+      "id": "Hunter × Hunter / Комүги",
+      "name": "Комүги",
+      "series": "Hunter × Hunter",
+      "image": "assets/characters/105.webp"
+    },
+    {
+      "id": "The Promised Neverland / Рэй",
+      "name": "Рэй",
+      "series": "The Promised Neverland",
+      "image": "assets/characters/106.webp"
+    },
+    {
+      "id": "My Hero Academia / Леди Наган",
+      "name": "Леди Наган",
+      "series": "My Hero Academia",
+      "image": "assets/characters/107.webp"
+    },
+    {
+      "id": "Attack on Titan / Жан Кирштейн",
+      "name": "Жан Кирштейн",
+      "series": "Attack on Titan",
+      "image": "assets/characters/108.webp"
+    },
+    {
+      "id": "One Piece / Фудзитора",
+      "name": "Фудзитора",
+      "series": "One Piece",
+      "image": "assets/characters/109.webp"
+    },
+    {
+      "id": "My Hero Academia / Хокс",
+      "name": "Хокс",
+      "series": "My Hero Academia",
+      "image": "assets/characters/110.webp"
+    },
+    {
+      "id": "The Promised Neverland / Эмма",
+      "name": "Эмма",
+      "series": "The Promised Neverland",
+      "image": "assets/characters/111.webp"
+    },
+    {
+      "id": "Hunter × Hunter / Хисока",
+      "name": "Хисока",
+      "series": "Hunter × Hunter",
+      "image": "assets/characters/112.webp"
+    },
+    {
+      "id": "My Hero Academia / Айзава Шота",
+      "name": "Айзава Шота",
+      "series": "My Hero Academia",
+      "image": "assets/characters/113.webp"
+    },
+    {
+      "id": "Jujutsu Kaisen / Мэгуми Фусигуро",
+      "name": "Мэгуми Фусигуро",
+      "series": "Jujutsu Kaisen",
+      "image": "assets/characters/114.webp"
+    },
+    {
+      "id": "One Piece / Ло Трафальгар",
+      "name": "Ло Трафальгар",
+      "series": "One Piece",
+      "image": "assets/characters/115.webp"
+    },
+    {
+      "id": "One Piece / Нами",
+      "name": "Нами",
+      "series": "One Piece",
+      "image": "assets/characters/116.webp"
+    },
+    {
+      "id": "Kaiju No. 8 / Кономи Оконоги",
+      "name": "Кономи Оконоги",
+      "series": "Kaiju No. 8",
+      "image": "assets/characters/117.webp"
+    },
+    {
+      "id": "My Hero Academia / Момо Яоёродзу",
+      "name": "Момо Яоёродзу",
+      "series": "My Hero Academia",
+      "image": "assets/characters/118.webp"
+    },
+    {
+      "id": "Black Clover / Финрал Рулакейс",
+      "name": "Финрал Рулакейс",
+      "series": "Black Clover",
+      "image": "assets/characters/119.webp"
+    },
+    {
+      "id": "Avatar: The Last Airbender / Сокка",
+      "name": "Сокка",
+      "series": "Avatar: The Last Airbender",
+      "image": "assets/characters/120.webp"
+    },
+    {
+      "id": "Demon Slayer / Синобу Кочо",
+      "name": "Синобу Кочо",
+      "series": "Demon Slayer",
+      "image": "assets/characters/121.webp"
+    },
+    {
+      "id": "One Piece / Тони Тони Чоппер",
+      "name": "Тони Тони Чоппер",
+      "series": "One Piece",
+      "image": "assets/characters/122.webp"
+    },
+    {
+      "id": "Food Wars! / Акира Хаяма",
+      "name": "Акира Хаяма",
+      "series": "Food Wars!",
+      "image": "assets/characters/123.webp"
+    },
+    {
+      "id": "Kaiju No. 8 / Мина Асиро",
+      "name": "Мина Асиро",
+      "series": "Kaiju No. 8",
+      "image": "assets/characters/124.webp"
+    },
+    {
+      "id": "One Piece / Усопп",
+      "name": "Усопп",
+      "series": "One Piece",
+      "image": "assets/characters/125.webp"
+    },
+    {
+      "id": "Jujutsu Kaisen / Май Дзэнин",
+      "name": "Май Дзэнин",
+      "series": "Jujutsu Kaisen",
+      "image": "assets/characters/126.webp"
+    },
+    {
+      "id": "Hunter × Hunter / Поккл",
+      "name": "Поккл",
+      "series": "Hunter × Hunter",
+      "image": "assets/characters/127.webp"
+    },
+    {
+      "id": "Jujutsu Kaisen / Махито",
+      "name": "Махито",
+      "series": "Jujutsu Kaisen",
+      "image": "assets/characters/128.webp"
+    },
+    {
+      "id": "My Hero Academia / Томура Сигараки",
+      "name": "Томура Сигараки",
+      "series": "My Hero Academia",
+      "image": "assets/characters/129.webp"
+    },
+    {
+      "id": "My Hero Academia / Кай Тисаки",
+      "name": "Кай Тисаки",
+      "series": "My Hero Academia",
+      "image": "assets/characters/130.webp"
+    },
+    {
+      "id": "One Piece / Бартоломью Кума",
+      "name": "Бартоломью Кума",
+      "series": "One Piece",
+      "image": "assets/characters/131.webp"
+    },
+    {
+      "id": "Avatar: The Legend of Korra / Амон",
+      "name": "Амон",
+      "series": "Avatar: The Legend of Korra",
+      "image": "assets/characters/132.webp"
+    },
+    {
+      "id": "Hunter × Hunter / Меруем",
+      "name": "Меруем",
+      "series": "Hunter × Hunter",
+      "image": "assets/characters/133.webp"
+    },
+    {
+      "id": "Black Clover / Юлий Новахроно",
+      "name": "Юлий Новахроно",
+      "series": "Black Clover",
+      "image": "assets/characters/134.webp"
+    },
+    {
+      "id": "Attack on Titan / Эрвин Смит",
+      "name": "Эрвин Смит",
+      "series": "Attack on Titan",
+      "image": "assets/characters/135.webp"
+    },
+    {
+      "id": "Demon Slayer / Кагая Убуясики",
+      "name": "Кагая Убуясики",
+      "series": "Demon Slayer",
+      "image": "assets/characters/136.webp"
+    },
+    {
+      "id": "One Piece / Эдвард Ньюгейт",
+      "name": "Эдвард Ньюгейт",
+      "series": "One Piece",
+      "image": "assets/characters/137.webp"
+    },
+    {
+      "id": "Jujutsu Kaisen / Масамити Яга",
+      "name": "Масамити Яга",
+      "series": "Jujutsu Kaisen",
+      "image": "assets/characters/138.webp"
+    },
+    {
+      "id": "Solo Leveling / Сон Джину",
+      "name": "Сон Джину",
+      "series": "Solo Leveling",
+      "image": "assets/characters/139.webp"
+    },
+    {
+      "id": "Hunter × Hunter / Морел Маккарнаси",
+      "name": "Морел Маккарнаси",
+      "series": "Hunter × Hunter",
+      "image": "assets/characters/140.webp"
+    },
+    {
+      "id": "One Piece / Канджуро",
+      "name": "Канджуро",
+      "series": "One Piece",
+      "image": "assets/characters/141.webp"
+    },
+    {
+      "id": "Black Clover / Рилл Буамортье",
+      "name": "Рилл Буамортье",
+      "series": "Black Clover",
+      "image": "assets/characters/142.webp"
+    },
+    {
+      "id": "My Hero Academia / Твайс",
+      "name": "Твайс",
+      "series": "My Hero Academia",
+      "image": "assets/characters/143.webp"
+    },
+    {
+      "id": "Food Wars! / Такуми Альдини",
+      "name": "Такуми Альдини",
+      "series": "Food Wars!",
+      "image": "assets/characters/144.webp"
+    },
+    {
+      "id": "Baki / Джек Ханма",
+      "name": "Джек Ханма",
+      "series": "Baki",
+      "image": "assets/characters/145.webp"
+    },
+    {
+      "id": "Baki / Кацүми Ороти",
+      "name": "Кацүми Ороти",
+      "series": "Baki",
+      "image": "assets/characters/146.webp"
+    },
+    {
+      "id": "My Hero Academia / Тэнья Иида",
+      "name": "Тэнья Иида",
+      "series": "My Hero Academia",
+      "image": "assets/characters/147.webp"
+    },
+    {
+      "id": "Dororo / Дайго Кагэмицу",
+      "name": "Дайго Кагэмицу",
+      "series": "Dororo",
+      "image": "assets/characters/148.webp"
+    },
+    {
+      "id": "Chainsaw Man / Химэно",
+      "name": "Химэно",
+      "series": "Chainsaw Man",
+      "image": "assets/characters/149.webp"
+    },
+    {
+      "id": "Rascal Does Not Dream / Май Сакурадзима",
+      "name": "Май Сакурадзима",
+      "series": "Rascal Does Not Dream",
+      "image": "assets/characters/150.webp"
+    },
+    {
+      "id": "Rascal Does Not Dream / Рио Футаба",
+      "name": "Рио Футаба",
+      "series": "Rascal Does Not Dream",
+      "image": "assets/characters/151.webp"
+    },
+    {
+      "id": "The Case Study of Vanitas / Ноэ Архивист",
+      "name": "Ноэ Архивист",
+      "series": "The Case Study of Vanitas",
+      "image": "assets/characters/152.webp"
+    },
+    {
+      "id": "One Piece / Брук",
+      "name": "Брук",
+      "series": "One Piece",
+      "image": "assets/characters/153.webp"
+    },
+    {
+      "id": "The Case Study of Vanitas / Жанна",
+      "name": "Жанна",
+      "series": "The Case Study of Vanitas",
+      "image": "assets/characters/154.webp"
+    },
+    {
+      "id": "Attack on Titan / Леви Аккерман",
+      "name": "Леви Аккерман",
+      "series": "Attack on Titan",
+      "image": "assets/characters/155.webp"
+    },
+    {
+      "id": "Demon Slayer / Канао Цуюри",
+      "name": "Канао Цуюри",
+      "series": "Demon Slayer",
+      "image": "assets/characters/156.webp"
+    },
+    {
+      "id": "Demon Slayer / Гию Томиока",
+      "name": "Гию Томиока",
+      "series": "Demon Slayer",
+      "image": "assets/characters/157.webp"
+    },
+    {
+      "id": "Solo Leveling / Эсиль Радиру",
+      "name": "Эсиль Радиру",
+      "series": "Solo Leveling",
+      "image": "assets/characters/158.webp"
+    },
+    {
+      "id": "Attack on Titan / Энни Леонхарт",
+      "name": "Энни Леонхарт",
+      "series": "Attack on Titan",
+      "image": "assets/characters/159.webp"
+    },
+    {
+      "id": "Tokyo Ghoul / Амон Котаро",
+      "name": "Амон Котаро",
+      "series": "Tokyo Ghoul",
+      "image": "assets/characters/160.webp"
+    },
+    {
+      "id": "Tokyo Ghoul / Судзуя Джузо",
+      "name": "Судзуя Джузо",
+      "series": "Tokyo Ghoul",
+      "image": "assets/characters/161.webp"
+    },
+    {
+      "id": "Hunter × Hunter / Кайт",
+      "name": "Кайт",
+      "series": "Hunter × Hunter",
+      "image": "assets/characters/162.webp"
+    },
+    {
+      "id": "My Hero Academia / Олл Майт",
+      "name": "Олл Майт",
+      "series": "My Hero Academia",
+      "image": "assets/characters/163.webp"
+    },
+    {
+      "id": "Avatar: The Last Airbender / Айро",
+      "name": "Айро",
+      "series": "Avatar: The Last Airbender",
+      "image": "assets/characters/164.webp"
+    },
+    {
+      "id": "Black Clover / Ями Сукэхиро",
+      "name": "Ями Сукэхиро",
+      "series": "Black Clover",
+      "image": "assets/characters/165.webp"
+    },
+    {
+      "id": "Jujutsu Kaisen / Годжо Сатору",
+      "name": "Годжо Сатору",
+      "series": "Jujutsu Kaisen",
+      "image": "assets/characters/166.webp"
+    },
+    {
+      "id": "One Piece / Сильверс Рэйли",
+      "name": "Сильверс Рэйли",
+      "series": "One Piece",
+      "image": "assets/characters/167.webp"
+    },
+    {
+      "id": "Food Wars! / Джоичиро Юкихира",
+      "name": "Джоичиро Юкихира",
+      "series": "Food Wars!",
+      "image": "assets/characters/168.webp"
+    },
+    {
+      "id": "Naruto / Хаятэ Гэкко",
+      "name": "Хаятэ Гэкко",
+      "series": "Naruto",
+      "image": "assets/characters/169.webp"
+    },
+    {
+      "id": "Naruto / Гэнма Ширануи",
+      "name": "Гэнма Ширануи",
+      "series": "Naruto",
+      "image": "assets/characters/170.webp"
+    },
+    {
+      "id": "Naruto / Наваки",
+      "name": "Наваки",
+      "series": "Naruto",
+      "image": "assets/characters/171.webp"
+    },
+    {
+      "id": "Naruto / Кинкаку",
+      "name": "Кинкаку",
+      "series": "Naruto",
+      "image": "assets/characters/172.webp"
+    },
+    {
+      "id": "Naruto / Гинкаку",
+      "name": "Гинкаку",
+      "series": "Naruto",
+      "image": "assets/characters/173.webp"
+    },
+    {
+      "id": "Naruto / Сакумо",
+      "name": "Сакумо",
+      "series": "Naruto",
+      "image": "assets/characters/174.webp"
+    },
+    {
+      "id": "Naruto / Иноичи",
+      "name": "Иноичи",
+      "series": "Naruto",
+      "image": "assets/characters/175.webp"
+    },
+    {
+      "id": "Naruto / Шикаку",
+      "name": "Шикаку",
+      "series": "Naruto",
+      "image": "assets/characters/176.webp"
+    },
+    {
+      "id": "Naruto / Мангэцу",
+      "name": "Мангэцу",
+      "series": "Naruto",
+      "image": "assets/characters/177.webp"
+    },
+    {
+      "id": "Naruto / Сай",
+      "name": "Сай",
+      "series": "Naruto",
+      "image": "assets/characters/178.webp"
+    },
+    {
+      "id": "Naruto / Тобирама",
+      "name": "Тобирама",
+      "series": "Naruto",
+      "image": "assets/characters/179.webp"
+    },
+    {
+      "id": "Naruto / Куренай",
+      "name": "Куренай",
+      "series": "Naruto",
+      "image": "assets/characters/180.webp"
+    },
+    {
+      "id": "Naruto / Таюя",
+      "name": "Таюя",
+      "series": "Naruto",
+      "image": "assets/characters/181.webp"
+    },
+    {
+      "id": "Naruto / Эбису",
+      "name": "Эбису",
+      "series": "Naruto",
+      "image": "assets/characters/182.webp"
+    }
+  ],
+  "pairs": [
+    {
+      "a": "Naruto / Хаку",
+      "b": "Naruto / Кимимаро",
+      "hook": "Мені керек еткен адам үшін денемнің ерекше қасиетін пайдалануға дайын болдым.",
+      "contrast": "Бірі Забузаға, екіншісі Орочимаруға адал болды.",
+      "deck": "Naruto Only",
+      "id": "p007"
+    },
+    {
+      "a": "Naruto / Кушина",
+      "b": "Naruto / Мито",
+      "hook": "Ішімдегі нәрсе келесі адамға өткенде, оның жалғыз қалмауы мен үшін маңызды болды.",
+      "contrast": "Мито Кушинаға ақыл айтты; Кушина Нарутоға өз чакрасының бір бөлігін қалдырды.",
+      "deck": "Naruto Only",
+      "id": "p008"
+    },
+    {
+      "a": "Naruto / Кинкаку",
+      "b": "Naruto / Гинкаку",
+      "hook": "Бұл шайқаста қате айтылған жалғыз сөз қарудан да қауіпті еді.",
+      "contrast": "Даруи алдымен Гинкакуға мөр басады; Кинкаку содан кейін өзгереді.",
+      "deck": "Naruto Only",
+      "id": "p012"
+    },
+    {
+      "a": "Naruto / Ирука",
+      "b": "Naruto / Эбису",
+      "hook": "Бір баланың ұстазы бола тұра, өзім де сол баладан бір нәрсе үйрендім.",
+      "contrast": "Ирука Нарутоны кішкентайынан қорғады; Эбисудың Нарутоға көзқарасы кейін өзгерді.",
+      "deck": "Naruto Only",
+      "id": "p013"
+    },
+    {
+      "a": "Naruto / Куренай",
+      "b": "Naruto / Таюя",
+      "hook": "Қарсыласым қозғалмай қалса, оны қолыммен ұстап тұрмын деп ойлама.",
+      "contrast": "Куренай гендзюцуға маманданған; Таюя иллюзияға дыбыс арқылы түсіреді.",
+      "deck": "Naruto Only",
+      "id": "p015"
+    },
+    {
+      "a": "Naruto / Данзо",
+      "b": "Naruto / Обито",
+      "hook": "Қарсыласым менің жеңілгенімді өз көзімен көрді. Соның өзі жеткіліксіз еді.",
+      "contrast": "Екеуі де Изанаги қолданды: біреуі Саскеге, екіншісі Конанға қарсы.",
+      "deck": "Naruto Only",
+      "id": "p016"
+    },
+    {
+      "a": "Naruto / Чиё",
+      "b": "Naruto / Сасори",
+      "hook": "Қарсыласым бір денені көрді. Бірақ қозғалысты кім басқарып тұрғанын да түсінуі керек еді.",
+      "contrast": "Чиё Сакураны жіппен басқарады; Сасори өз денесін қуыршаққа айналдырған.",
+      "deck": "Naruto Only",
+      "id": "p017"
+    },
+    {
+      "a": "Naruto / Тобирама",
+      "b": "Naruto / Минато",
+      "hook": "Шайқас басталмай тұрып қалдырған белгі ұрыс үстінде шешуші болуы мүмкін.",
+      "contrast": "Екеуі де белгіленген нүктеге лезде ауысатын техниканы қолданады.",
+      "deck": "Naruto Only",
+      "id": "p018"
+    },
+    {
+      "a": "Naruto / Муу",
+      "b": "Naruto / Гэнгэцу Ходзуки",
+      "hook": "Мені жеңу үшін алдымен қай жерге соғу керегін табу керек болды.",
+      "contrast": "Муу жасырынады; Гэнгэцу сағым жасайды.",
+      "deck": "Naruto Only",
+      "id": "p019"
+    },
+    {
+      "a": "Naruto / Иноичи",
+      "b": "Naruto / Шикаку",
+      "hook": "Соңғы сәтте де біздің жұмысымыз майданның ортасында тұрған адамдарға жетуі керек еді.",
+      "contrast": "Бірі байланысты ұстайды, бірі ұрыс жоспарын береді.",
+      "deck": "Naruto Only",
+      "id": "p020"
+    },
+    {
+      "a": "Naruto / Мангэцу",
+      "b": "Naruto / Суйгэцу",
+      "hook": "Қолға жақсы қару түссе де, өз денемнің өзі бөлек артықшылық беретін.",
+      "contrast": "Екеуі Ходзуки әулетінен; Суйгэцу ағасының жолын қуғысы келді.",
+      "deck": "Naruto Only",
+      "id": "p021"
+    },
+    {
+      "a": "Naruto / Ао",
+      "b": "Naruto / Какаши",
+      "hook": "Ауылдастарым маған қарап, басқа бір әулеттің қабілетін көретін.",
+      "contrast": "Аоның Бьякуганы ұрыстан келді; Какашиге Шаринганын Обито сыйлады.",
+      "deck": "Naruto Only",
+      "id": "p022"
+    },
+    {
+      "a": "Naruto / Наваки",
+      "b": "Naruto / Дан Като",
+      "hook": "Менің арманымды кейін басқа баладан естігенде, ол мені есіне алды.",
+      "contrast": "Екеуінің Хокаге болу арманы Цунадэге Нарутоны көргенде есіне түседі.",
+      "deck": "Naruto Only",
+      "id": "p023"
+    },
+    {
+      "a": "Naruto / Хиаши",
+      "b": "Naruto / Хизаши",
+      "hook": "Мына бет-әлпет басқа адамдікі деп қабылданса, бүтін бір ауылдың тағдыры өзгерер еді.",
+      "contrast": "Хизаши егіз ағасының орнына өлімге барды.",
+      "deck": "Naruto Only",
+      "id": "p024"
+    },
+    {
+      "a": "Naruto / Яхико",
+      "b": "Naruto / Нагато",
+      "hook": "Адамдар кейін біздің мақсатымызды бір бет-әлпет арқылы таныды.",
+      "contrast": "Яхиконың денесін Нагато Тэндо ретінде басқарды.",
+      "deck": "Naruto Only",
+      "id": "p026"
+    },
+    {
+      "a": "Naruto / Хаятэ Гэкко",
+      "b": "Naruto / Гэнма Ширануи",
+      "hook": "Мен алаңға шыққанда, екі адамның біреуі ғана келесі кезеңге өтетін.",
+      "contrast": "Хаятэ іріктеуге, Гэнма финалға төрелік етті.",
+      "deck": "Naruto Only",
+      "id": "p028"
+    },
+    {
+      "a": "Naruto / Сакумо",
+      "b": "Naruto / Итачи",
+      "hook": "Мені айыптаған адамдар сол кезде нені қорғауға тырысқанымды түгел білмеді.",
+      "contrast": "Сакумо тапсырмадан бұрын серіктерін таңдады; Итачидің ауыл алдындағы құпия міндеті болды.",
+      "deck": "Naruto Only",
+      "id": "p029"
+    },
+    {
+      "a": "Naruto / Сай",
+      "b": "Naruto / Кабуто",
+      "hook": "Маған қойылған есім кім екенімді толық түсіндірмейтін.",
+      "contrast": "Сай Түбір ұйымында өсті; Кабутоның тұлға іздеуі балалар үйі мен тыңшылыққа байланысты.",
+      "deck": "Naruto Only",
+      "id": "p031"
+    },
+    {
+      "a": "Naruto / Раса",
+      "b": "Naruto / Гаара",
+      "hook": "Мен әуеге көтерген нәрсе алыстан бірдей көрінуі мүмкін. Салмағы бәрін өзгертеді.",
+      "contrast": "Төртінші Кадзэкагэ алтын шаңын, Бесінші құмды басқарады.",
+      "deck": "Naruto Only",
+      "id": "p032"
+    },
+    {
+      "a": "Naruto / Конан",
+      "b": "Naruto / Шикамару",
+      "hook": "Қарсыласым мықты болғандықтан, ұрыс өтетін жерді алдын ала дайындадым.",
+      "contrast": "Конан Обитоға қағаз тұзағын, Шикамару Хиданға орман ішінде тұзақ дайындады.",
+      "deck": "Naruto Only",
+      "id": "p034"
+    },
+    {
+      "a": "Naruto / Шисуи",
+      "b": "Naruto / Обито",
+      "hook": "Менен қалған бір көз басқа біреудің шешіміне әсер етті.",
+      "contrast": "Шисуи көзін Итачиге, Обито Какашиге берді.",
+      "deck": "Naruto Only",
+      "id": "p025"
+    },
+    {
+      "a": "Naruto / Асума",
+      "b": "Naruto / Минато",
+      "hook": "Балам ержеткенде мен туралы көбінесе өзге адамдардан еститін болады.",
+      "contrast": "Асума өлгенде Мирай әлі тумаған; Минато өлгенде Наруто жаңа туған еді.",
+      "deck": "Naruto Only",
+      "id": "p027"
+    },
+    {
+      "a": "Naruto / Фугаку",
+      "b": "Naruto / Хиаши",
+      "hook": "Үйдегі әңгіме мен әулеттің болашағы бір әңгімеге айналып кететін.",
+      "contrast": "Бірі Итачи мен Саскенің, екіншісі Хината мен Ханабидің әкесі.",
+      "deck": "Naruto Only",
+      "id": "p030"
+    },
+    {
+      "a": "Naruto / Канкуро",
+      "b": "Naruto / Сасори",
+      "hook": "Бір кезде қарсы жақтың қолында болған дене кейін менің де қаруыма айналды.",
+      "contrast": "Канкуро кейін Сасоридің қуыршақ денесін қолданады; Сасори Үшінші Кадзэкагэні қуыршаққа айналдырды.",
+      "deck": "Naruto Only",
+      "id": "p033"
+    },
+    {
+      "a": "Naruto / Торунэ",
+      "b": "Naruto / Чоджи",
+      "hook": "Денем ұрыс тәсілімді көрсетеді, бірақ көрінген белгі оның қалай жұмыс істейтінін түгел ашпайды.",
+      "contrast": "Денесіне тисе қауіпті болатын ұсақ жәндіктермен шайқасады. · Денесін үлкейту әулеттік техникасына жатады.",
+      "deck": "Naruto Only",
+      "id": "p002"
+    },
+    {
+      "a": "Naruto / Джирайя",
+      "b": "Naruto / Орочимару",
+      "hook": "Шәкіртімнің өз жолын таңдауына менің сәтсіздігім де ықпал етті.",
+      "contrast": "Жаңбыр еліндегі шәкірттерімен қайта кездесуі қайғылы аяқталды. · Саскенің денесін алмақ болып, өзі жеңілді.",
+      "deck": "Naruto Only",
+      "id": "p014"
+    },
+    {
+      "a": "Naruto / Гари",
+      "b": "Naruto / Ханзо",
+      "hook": "Бүкіл бөлімшенің шайқасы жалғыз менің жекпе-жегімнен әлдеқайда үлкен еді.",
+      "contrast": "Жарылыс стихиясымен соғысты. · Мифунэмен қайта кездесіп, бұрынғы сенімін еске алды.",
+      "deck": "Naruto Only",
+      "id": "p037"
+    },
+    {
+      "a": "Naruto / Рин",
+      "b": "Naruto / Хаширама",
+      "hook": "Менен кейін қалған дененің өзі басқа бір адамның жоспарына кірді.",
+      "contrast": "Оған Үшқұйрықты күштеп салды. · Жасушалары көптеген тәжірибеге пайдаланылды.",
+      "deck": "Naruto Only",
+      "id": "p038"
+    },
+    {
+      "a": "Naruto / Югито",
+      "b": "Naruto / Роши",
+      "hook": "Біздің денемізде ауылға қажет күш болды, бірақ ауыл бізге бірдей қарамады.",
+      "contrast": "Бұлт ауылының Екіқұйрық иесі. · Төртқұйрықтың иесі тас ауылынан шыққан.",
+      "deck": "Naruto Only",
+      "id": "p040"
+    },
+    {
+      "a": "Naruto / Забуза",
+      "b": "Naruto / Дейдара",
+      "hook": "Бір сәтте менің орнымда шын мен тұр ма деген сұрақ жекпе-жектің шешіміне айналады.",
+      "contrast": "Су клонын пайдаланады. · Саздан жасалған көшірмемен алдайды.",
+      "deck": "Naruto Only",
+      "id": "p043"
+    },
+    {
+      "a": "Naruto / Нэджи",
+      "b": "Naruto / Гай",
+      "hook": "Шешуші сәтте қарсыласты жеңуден бұрын біреудің тірі қалуы маңызды болды.",
+      "contrast": "Наруто мен Хинатаны соққыдан жапты. · Мадараны тоқтату үшін соңғы қақпаны ашты.",
+      "deck": "Naruto Only",
+      "id": "p125"
+    },
+    {
+      "a": "Naruto / Шино",
+      "b": "Naruto / Джүго",
+      "hook": "Денем ұрыс тәсілімді көрсетеді, бірақ көрінген белгі оның қалай жұмыс істейтінін түгел ашпайды.",
+      "contrast": "Жәндіктерін өз ішінде асырайды. · Табиғи энергия оның түрленуіне әсер етеді.",
+      "deck": "Naruto Only",
+      "id": "p036"
+    },
+    {
+      "a": "Naruto / Үшінші Райкагэ",
+      "b": "Naruto / Пакура",
+      "hook": "Бүкіл бөлімшенің шайқасы жалғыз менің жекпе-жегімнен әлдеқайда үлкен еді.",
+      "contrast": "Өз денесіндегі жалғыз тыртық қорғанысын бұзудың кілті болды. · Күйдіретін стихиясымен шайқасты.",
+      "deck": "Naruto Only",
+      "id": "p047"
+    },
+    {
+      "a": "Naruto / Наруто",
+      "b": "Naruto / Киллер Би",
+      "hook": "Біздің денемізде ауылға қажет күш болды, бірақ ауыл бізге бірдей қарамады.",
+      "contrast": "Әкесінің шешімімен туған күні джинчурики болды. · Сегізқұйрықпен келісімге келді.",
+      "deck": "Naruto Only",
+      "id": "p100"
+    },
+    {
+      "a": "Naruto / Хизаши",
+      "b": "Naruto / Мадара",
+      "hook": "Мен шешім қабылдағанда, бүкіл әулет соның салдарын көтерді.",
+      "contrast": "Егіз ағасының орнына өзі баруды таңдады. · Учиха мен Сенджу одағына алғаш қатысып, кейін ауылдан кетті.",
+      "deck": "Naruto Only",
+      "id": "p051"
+    },
+    {
+      "a": "Naruto / Шикамару",
+      "b": "Naruto / Тэн-Тэн",
+      "hook": "Шайқас басталғанша дайындалған нәрсе қарсыласымның таңдауын тарылтты.",
+      "contrast": "Хиданға орманда шұңқыр дайындады. · Қару-жарағын шиыршықтарға алдын ала жинайды.",
+      "deck": "Naruto Only",
+      "id": "p089"
+    },
+    {
+      "a": "Naruto / Джирайя",
+      "b": "Naruto / Хирузен",
+      "hook": "Шәкіртімнің өз жолын таңдауына менің сәтсіздігім де ықпал етті.",
+      "contrast": "Жаңбыр еліндегі шәкірттерімен қайта кездесуі қайғылы аяқталды. · Орочимаруды ертерек тоқтата алмады.",
+      "deck": "Naruto Only",
+      "id": "p054"
+    },
+    {
+      "a": "Naruto / Үшінші Кадзэкагэ",
+      "b": "Naruto / Кимимаро",
+      "hook": "Менен кейін қалған дененің өзі басқа бір адамның жоспарына кірді.",
+      "contrast": "Сасори оның денесінен адам-қуыршақ жасады. · Орочимару оны болашақ денесі ретінде қарастырды.",
+      "deck": "Naruto Only",
+      "id": "p108"
+    },
+    {
+      "a": "Naruto / Ао",
+      "b": "Naruto / Итачи",
+      "hook": "Біреудің көзі менің келесі шешіміме тікелей әсер етті.",
+      "contrast": "Ұрыста алған Бьякуганымен тұзақты байқайды. · Шисуидің көзін қарғаға жасырады.",
+      "deck": "Naruto Only",
+      "id": "p010"
+    },
+    {
+      "a": "Naruto / Кушина",
+      "b": "Naruto / Утаката",
+      "hook": "Біздің денемізде ауылға қажет күш болды, бірақ ауыл бізге бірдей қарамады.",
+      "contrast": "Тоғызқұйрықты Митодан кейін қабылдады. · Алтықұйрықтың иесі көпіршіктер қолданады.",
+      "deck": "Naruto Only",
+      "id": "p006"
+    },
+    {
+      "a": "Naruto / Кидомару",
+      "b": "Naruto / Чоджи",
+      "hook": "Денем ұрыс тәсілімді көрсетеді, бірақ көрінген белгі оның қалай жұмыс істейтінін түгел ашпайды.",
+      "contrast": "Жіп пен садақ қолданады. · Денесін үлкейту әулеттік техникасына жатады.",
+      "deck": "Naruto Only",
+      "id": "p046"
+    },
+    {
+      "a": "Naruto / Мито",
+      "b": "Naruto / Ягура",
+      "hook": "Біздің денемізде ауылға қажет күш болды, бірақ ауыл бізге бірдей қарамады.",
+      "contrast": "Тоғызқұйрықтың алғашқы иесі болған. · Үшқұйрық иесі тұман ауылын басқарды.",
+      "deck": "Naruto Only",
+      "id": "p050"
+    },
+    {
+      "a": "Naruto / Джүго",
+      "b": "Naruto / Сакон",
+      "hook": "Денем ұрыс тәсілімді көрсетеді, бірақ көрінген белгі оның қалай жұмыс істейтінін түгел ашпайды.",
+      "contrast": "Табиғи энергия оның түрленуіне әсер етеді. · Уконмен бір денені бөлісе алады.",
+      "deck": "Naruto Only",
+      "id": "p106"
+    },
+    {
+      "a": "Naruto / Роши",
+      "b": "Naruto / Хан",
+      "hook": "Біздің денемізде ауылға қажет күш болды, бірақ ауыл бізге бірдей қарамады.",
+      "contrast": "Төртқұйрықтың иесі тас ауылынан шыққан. · Бесқұйрықтың иесі буға негізделген қабілет қолданады.",
+      "deck": "Naruto Only",
+      "id": "p060"
+    },
+    {
+      "a": "Naruto / Нэджи",
+      "b": "Naruto / Ирука",
+      "hook": "Шешуші сәтте қарсыласты жеңуден бұрын біреудің тірі қалуы маңызды болды.",
+      "contrast": "Наруто мен Хинатаны соққыдан жапты. · Мидзуки лақтырған қарудан Нарутоны қорғады.",
+      "deck": "Naruto Only",
+      "id": "p001"
+    },
+    {
+      "a": "Naruto / Конан",
+      "b": "Naruto / Канкуро",
+      "hook": "Шайқас басталғанша дайындалған нәрсе қарсыласымның таңдауын тарылтты.",
+      "contrast": "Обитоға қарсы су бетін қағаз тұзағына айналдырды. · Қуыршақ ішінде басқа қуыршақ жасырып қарсыласын қамайды.",
+      "deck": "Naruto Only",
+      "id": "p039"
+    },
+    {
+      "a": "Naruto / Данзо",
+      "b": "Naruto / Нагато",
+      "hook": "Біреудің көзі менің келесі шешіміме тікелей әсер етті.",
+      "contrast": "Шисуидің көзін келіссөзде қолданады. · Өзіне бала кезінде салынған көздердің шын иесін алғашында білмейді.",
+      "deck": "Naruto Only",
+      "id": "p052"
+    },
+    {
+      "a": "Naruto / Мадара",
+      "b": "Naruto / Хаширама",
+      "hook": "Мен шешім қабылдағанда, бүкіл әулет соның салдарын көтерді.",
+      "contrast": "Учиха мен Сенджу одағына алғаш қатысып, кейін ауылдан кетті. · Әулеттер арасындағы соғысты тоқтату үшін ауыл құруды ұсынды.",
+      "deck": "Naruto Only",
+      "id": "p061"
+    },
+    {
+      "a": "Naruto / Гэнгэцу Ходзуки",
+      "b": "Naruto / Дейдара",
+      "hook": "Бір сәтте менің орнымда шын мен тұр ма деген сұрақ жекпе-жектің шешіміне айналады.",
+      "contrast": "Алып ұлу сағым жасайды. · Саздан жасалған көшірмемен алдайды.",
+      "deck": "Naruto Only",
+      "id": "p063"
+    },
+    {
+      "a": "Naruto / Муу",
+      "b": "Naruto / Гари",
+      "hook": "Бүкіл бөлімшенің шайқасы жалғыз менің жекпе-жегімнен әлдеқайда үлкен еді.",
+      "contrast": "Соғыста Оноки мен Гаараға қарсы тұрды. · Жарылыс стихиясымен соғысты.",
+      "deck": "Naruto Only",
+      "id": "p003"
+    },
+    {
+      "a": "Naruto / Чиё",
+      "b": "Naruto / Гай",
+      "hook": "Шешуші сәтте қарсыласты жеңуден бұрын біреудің тірі қалуы маңызды болды.",
+      "contrast": "Гаараға өз өмірін берді. · Мадараны тоқтату үшін соңғы қақпаны ашты.",
+      "deck": "Naruto Only",
+      "id": "p035"
+    },
+    {
+      "a": "Naruto / Рин",
+      "b": "Naruto / Дан Като",
+      "hook": "Менен кейін қалған дененің өзі басқа бір адамның жоспарына кірді.",
+      "contrast": "Оған Үшқұйрықты күштеп салды. · Қайта тірілген соң рухымен Цунадэге жетті.",
+      "deck": "Naruto Only",
+      "id": "p048"
+    },
+    {
+      "a": "Naruto / Хирузен",
+      "b": "Naruto / Какаши",
+      "hook": "Шәкіртімнің өз жолын таңдауына менің сәтсіздігім де ықпал етті.",
+      "contrast": "Орочимаруды ертерек тоқтата алмады. · Саскені Конохада ұстап қала алмады.",
+      "deck": "Naruto Only",
+      "id": "p064"
+    },
+    {
+      "a": "Naruto / Тэн-Тэн",
+      "b": "Naruto / Кабуто",
+      "hook": "Шайқас басталғанша дайындалған нәрсе қарсыласымның таңдауын тарылтты.",
+      "contrast": "Қару-жарағын шиыршықтарға алдын ала жинайды. · Соғысқа дейін қайта тірілтетін денелерді жинады.",
+      "deck": "Naruto Only",
+      "id": "p109"
+    },
+    {
+      "a": "Naruto / Раса",
+      "b": "Naruto / Ханзо",
+      "hook": "Бүкіл бөлімшенің шайқасы жалғыз менің жекпе-жегімнен әлдеқайда үлкен еді.",
+      "contrast": "Өлімнен кейін ұлының қандай Кадзэкагэ болғанын көрді. · Мифунэмен қайта кездесіп, бұрынғы сенімін еске алды.",
+      "deck": "Naruto Only",
+      "id": "p077"
+    },
+    {
+      "a": "Naruto / Орочимару",
+      "b": "Naruto / Асума",
+      "hook": "Шәкіртімнің өз жолын таңдауына менің сәтсіздігім де ықпал етті.",
+      "contrast": "Саскенің денесін алмақ болып, өзі жеңілді. · Оның өлімі Шикамаруды жауапкершілікті өзіне алуға итермеледі.",
+      "deck": "Naruto Only",
+      "id": "p084"
+    },
+    {
+      "a": "Naruto / Яхико",
+      "b": "Naruto / Үшінші Кадзэкагэ",
+      "hook": "Менен кейін қалған дененің өзі басқа бір адамның жоспарына кірді.",
+      "contrast": "Оның денесі Тэндоға айналды. · Сасори оның денесінен адам-қуыршақ жасады.",
+      "deck": "Naruto Only",
+      "id": "p148"
+    },
+    {
+      "a": "Naruto / Торунэ",
+      "b": "Naruto / Суйгэцу",
+      "hook": "Денем ұрыс тәсілімді көрсетеді, бірақ көрінген белгі оның қалай жұмыс істейтінін түгел ашпайды.",
+      "contrast": "Денесіне тисе қауіпті болатын ұсақ жәндіктермен шайқасады. · Денесін суға айналдыра алады.",
+      "deck": "Naruto Only",
+      "id": "p076"
+    },
+    {
+      "a": "Naruto / Югито",
+      "b": "Naruto / Утаката",
+      "hook": "Біздің денемізде ауылға қажет күш болды, бірақ ауыл бізге бірдей қарамады.",
+      "contrast": "Бұлт ауылының Екіқұйрық иесі. · Алтықұйрықтың иесі көпіршіктер қолданады.",
+      "deck": "Naruto Only",
+      "id": "p080"
+    },
+    {
+      "a": "Naruto / Шино",
+      "b": "Naruto / Кидомару",
+      "hook": "Денем ұрыс тәсілімді көрсетеді, бірақ көрінген белгі оның қалай жұмыс істейтінін түгел ашпайды.",
+      "contrast": "Жәндіктерін өз ішінде асырайды. · Жіп пен садақ қолданады.",
+      "deck": "Naruto Only",
+      "id": "p096"
+    },
+    {
+      "a": "Naruto / Фугаку",
+      "b": "Naruto / Итачи",
+      "hook": "Мен шешім қабылдағанда, бүкіл әулет соның салдарын көтерді.",
+      "contrast": "Учиха көтерілісінің ортасында тұрды. · Әулет тағдыры мен інісінің өмірі арасында таңдау жасады.",
+      "deck": "Naruto Only",
+      "id": "p041"
+    },
+    {
+      "a": "Naruto / Наруто",
+      "b": "Naruto / Дейдара",
+      "hook": "Бір сәтте менің орнымда шын мен тұр ма деген сұрақ жекпе-жектің шешіміне айналады.",
+      "contrast": "Көлеңке клондары дербес әрекет етеді. · Саздан жасалған көшірмемен алдайды.",
+      "deck": "Naruto Only",
+      "id": "p083"
+    },
+    {
+      "a": "Naruto / Хаку",
+      "b": "Naruto / Нэджи",
+      "hook": "Шешуші сәтте қарсыласты жеңуден бұрын біреудің тірі қалуы маңызды болды.",
+      "contrast": "Забузаны денесімен қорғады. · Наруто мен Хинатаны соққыдан жапты.",
+      "deck": "Naruto Only",
+      "id": "p055"
+    },
+    {
+      "a": "Naruto / Шисуи",
+      "b": "Naruto / Мадара",
+      "hook": "Мен шешім қабылдағанда, бүкіл әулет соның салдарын көтерді.",
+      "contrast": "Әулет төңкерісін гендзюцумен тоқтатқысы келді. · Учиха мен Сенджу одағына алғаш қатысып, кейін ауылдан кетті.",
+      "deck": "Naruto Only",
+      "id": "p071"
+    },
+    {
+      "a": "Naruto / Забуза",
+      "b": "Naruto / Канкуро",
+      "hook": "Бір сәтте менің орнымда шын мен тұр ма деген сұрақ жекпе-жектің шешіміне айналады.",
+      "contrast": "Су клонын пайдаланады. · Өзі болып киінген қуыршақпен қарсыласын алдайды.",
+      "deck": "Naruto Only",
+      "id": "p093"
+    },
+    {
+      "a": "Naruto / Гари",
+      "b": "Naruto / Пакура",
+      "hook": "Бүкіл бөлімшенің шайқасы жалғыз менің жекпе-жегімнен әлдеқайда үлкен еді.",
+      "contrast": "Жарылыс стихиясымен соғысты. · Күйдіретін стихиясымен шайқасты.",
+      "deck": "Naruto Only",
+      "id": "p087"
+    },
+    {
+      "a": "Naruto / Муу",
+      "b": "Naruto / Үшінші Райкагэ",
+      "hook": "Бүкіл бөлімшенің шайқасы жалғыз менің жекпе-жегімнен әлдеқайда үлкен еді.",
+      "contrast": "Соғыста Оноки мен Гаараға қарсы тұрды. · Өз денесіндегі жалғыз тыртық қорғанысын бұзудың кілті болды.",
+      "deck": "Naruto Only",
+      "id": "p117"
+    },
+    {
+      "a": "Naruto / Кушина",
+      "b": "Naruto / Ягура",
+      "hook": "Біздің денемізде ауылға қажет күш болды, бірақ ауыл бізге бірдей қарамады.",
+      "contrast": "Тоғызқұйрықты Митодан кейін қабылдады. · Үшқұйрық иесі тұман ауылын басқарды.",
+      "deck": "Naruto Only",
+      "id": "p070"
+    },
+    {
+      "a": "Naruto / Какаши",
+      "b": "Naruto / Обито",
+      "hook": "Біреудің көзі менің келесі шешіміме тікелей әсер етті.",
+      "contrast": "Обитоның сыйын командасын қорғауға қолданады. · Бір көзін серігіне беріп, екіншісін өзі пайдаланады.",
+      "deck": "Naruto Only",
+      "id": "p062"
+    },
+    {
+      "a": "Naruto / Гаара",
+      "b": "Naruto / Югито",
+      "hook": "Біздің денемізде ауылға қажет күш болды, бірақ ауыл бізге бірдей қарамады.",
+      "contrast": "Бірқұйрық шыққаннан кейін де Кадзэкагэ болып қалды. · Бұлт ауылының Екіқұйрық иесі.",
+      "deck": "Naruto Only",
+      "id": "p130"
+    },
+    {
+      "a": "Naruto / Шикамару",
+      "b": "Naruto / Сасори",
+      "hook": "Шайқас басталғанша дайындалған нәрсе қарсыласымның таңдауын тарылтты.",
+      "contrast": "Хиданға орманда шұңқыр дайындады. · Денелерден арнайы қаруланған қуыршақ коллекциясын жасады.",
+      "deck": "Naruto Only",
+      "id": "p005"
+    },
+    {
+      "a": "Naruto / Ао",
+      "b": "Naruto / Данзо",
+      "hook": "Біреудің көзі менің келесі шешіміме тікелей әсер етті.",
+      "contrast": "Ұрыста алған Бьякуганымен тұзақты байқайды. · Шисуидің көзін келіссөзде қолданады.",
+      "deck": "Naruto Only",
+      "id": "p112"
+    },
+    {
+      "a": "Naruto / Кушина",
+      "b": "Naruto / Хан",
+      "hook": "Біздің денемізде ауылға қажет күш болды, бірақ ауыл бізге бірдей қарамады.",
+      "contrast": "Тоғызқұйрықты Митодан кейін қабылдады. · Бесқұйрықтың иесі буға негізделген қабілет қолданады.",
+      "deck": "Naruto Only",
+      "id": "p090"
+    },
+    {
+      "a": "Naruto / Хиаши",
+      "b": "Naruto / Хаширама",
+      "hook": "Мен шешім қабылдағанда, бүкіл әулет соның салдарын көтерді.",
+      "contrast": "Негізгі тармақтың басшысы ретінде бұлт ауылымен жанжалға тап болды. · Әулеттер арасындағы соғысты тоқтату үшін ауыл құруды ұсынды.",
+      "deck": "Naruto Only",
+      "id": "p009"
+    },
+    {
+      "a": "Naruto / Минато",
+      "b": "Naruto / Орочимару",
+      "hook": "Шәкіртімнің өз жолын таңдауына менің сәтсіздігім де ықпал етті.",
+      "contrast": "Какаши мен Обитоны командалас ретінде оқытты. · Саскенің денесін алмақ болып, өзі жеңілді.",
+      "deck": "Naruto Only",
+      "id": "p044"
+    },
+    {
+      "a": "Chainsaw Man / Макима",
+      "b": "Kakegurui / Юмеко Джабами",
+      "hook": "Өзіме керек жауапты табу үшін қарсы адамның жүзін емес, қандай қадам жасайтынын бақылаймын.",
+      "contrast": "Макима Дэндзиге деген ықыласын бақылау құралына айналдырады. · Юмеко үстелдегі алдауды байқап, тәуекелді әдейі қабылдайды.",
+      "deck": "Anime Mix",
+      "id": "p151"
+    },
+    {
+      "a": "My Hero Academia / Идзуку Мидория",
+      "b": "Hunter × Hunter / Курапика",
+      "hook": "Керек нәтижеге бір сәтте жету үшін өз денем төлейтін бағаны саналы түрде қабылдадым.",
+      "contrast": "Алғашында One For All қолданғанда сүйектері сынады. · Император уақыты өмір ұзақтығына әсер етеді.",
+      "deck": "Anime Mix",
+      "id": "p152"
+    },
+    {
+      "a": "One Piece / Бартоломью Кума",
+      "b": "Avatar: The Legend of Korra / Амон",
+      "hook": "Адамға жанасу мен үшін жай қимыл емес: бірнеше секундтан кейін оның денесі мүлде басқа күйде болады.",
+      "contrast": "Табанша қабілетімен адамды алыстата алады. · Қан магиясы арқылы өзгенің магиясын бұғаттайды.",
+      "deck": "Anime Mix",
+      "id": "p153"
+    },
+    {
+      "a": "Kaiju No. 8 / Кафка Хибино",
+      "b": "Avatar: The Last Airbender / Аанг",
+      "hook": "Екінші мүмкіндік пайда болғанда, бұрынғы шектеуді жеңу үшін денемді қайта үйреттім.",
+      "contrast": "Жас шегі өзгергеннен кейін қайта емтихан тапсырды. · Мұздан оянғаннан кейін қалған стихияларды меңгеруге кірісті.",
+      "deck": "Anime Mix",
+      "id": "p160"
+    },
+    {
+      "a": "Rascal Does Not Dream / Рио Футаба",
+      "b": "Your Name / Таки Татибана",
+      "hook": "Басқалар көрмеген өзгерісті бірінші байқасам да, оны сөзбен дәлелдеу қиын.",
+      "contrast": "Синдром салдарынан екі нұсқасы қатар өмір сүрді. · Дене ауысу тәжірибесін басқалармен бірдей есіне түсіре алмайды.",
+      "deck": "Anime Mix",
+      "id": "p162"
+    },
+    {
+      "a": "Dororo / Дороро",
+      "b": "Demon Slayer / Зэницу Агацума",
+      "hook": "Тәжірибелі адам мені әлсіз көрді. Ол менің ұсақ белгілерден не түсінетінімді есепке алмады.",
+      "contrast": "Көшеде тіршілік етуі адамдардың ниетін байқауға үйретті. · Есту қабілетімен өзге адам байқамаған дыбысты ажыратады.",
+      "deck": "Anime Mix",
+      "id": "p171"
+    },
+    {
+      "a": "Violet Evergarden / Вайолет Эвергарден",
+      "b": "Food Wars! / Эрина Накири",
+      "hook": "Менің кәсібімде қолдың дәлдігі маңызды. Бір ғана қателік қарсы алдымдағы адамның тағдырын өзгертеді.",
+      "contrast": "Протез қолдарымен өзгенің атынан хат тереді. · Дәм айырмасын сезуі тағамды бағалауда шешуші.",
+      "deck": "Anime Mix",
+      "id": "p174"
+    },
+    {
+      "a": "Black Clover / Юлий Новахроно",
+      "b": "Attack on Titan / Эрвин Смит",
+      "hook": "Ізбасарларым менің қаншалық күшті екенімді ғана емес, олардың атынан қандай шешім қабылдайтынымды да бақылады.",
+      "contrast": "Сиқыршы патша ретінде патшалық тұрғындарын қорғады. · Жасақтың құрбандығына өзі де қосылды.",
+      "deck": "Anime Mix",
+      "id": "p191"
+    },
+    {
+      "a": "Death Note / Лайт Ягами",
+      "b": "Toilet-bound Hanako-kun / Нэнэ Ясиро",
+      "hook": "Мен ережені бұзғанымды жұрт түсінгенше, іздеген адамымның атын біліп үлгеруім керек.",
+      "contrast": "Дәптерді қолдану үшін нысананың аты мен жүзін білуі қажет. · Мектеп аңызындағы Ханаконы шақырып, оның шын тұлғасын біртіндеп таниды.",
+      "deck": "Anime Mix",
+      "id": "p222"
+    },
+    {
+      "a": "Tokyo Ghoul / Амон Котаро",
+      "b": "The Case Study of Vanitas / Ноэ Архивист",
+      "hook": "Жекпе-жек алдында қарсыласым мені адам ретінде таныса, менің қай жақта екенімді анықтау оған қиындайды.",
+      "contrast": "Канэкимен кездесулері гульдерді біржақты көруін өзгертеді. · Адам Ванитаспен бірге вампирлерге көмектеседі.",
+      "deck": "Anime Mix",
+      "id": "p233"
+    },
+    {
+      "a": "Jujutsu Kaisen / Мэгуми Фусигуро",
+      "b": "Solo Leveling / Сон Джину",
+      "hook": "Көрініп тұрған қарсыластан бұрын оның жанында не қалдырғанын тексеру керек.",
+      "contrast": "Көлеңкеден сикигамилер шақырады. · Жеңілгендердің көлеңкелерін әскеріне қосады.",
+      "deck": "Anime Mix",
+      "id": "p448"
+    },
+    {
+      "a": "The Promised Neverland / Норман",
+      "b": "The Promised Neverland / Рэй",
+      "hook": "Үйдегілердің қолына толық шындық түссе, менің ойластырған қашу жолым жабылады.",
+      "contrast": "Қабырға сыртындағы орды анықтады. · Бақылау құрылғысы мен Изабелла жайлы білімін пайдаланды.",
+      "deck": "Anime Mix",
+      "id": "p195"
+    },
+    {
+      "a": "Baki / Джек Ханма",
+      "b": "Baki / Кацүми Ороти",
+      "hook": "Жарыс басталмай тұрып адамдар менің отбасым туралы естіген. Бұл жеңіске дайындықтың орнына жүрмеді.",
+      "contrast": "Юдзироның ұлы ретінде денесін шегіне дейін өзгертеді. · Доппо Оро́тидің асыранды ұлы және каратэші.",
+      "deck": "Anime Mix",
+      "id": "p277"
+    },
+    {
+      "a": "Chainsaw Man / Аки Хаякава",
+      "b": "Demon Slayer / Канао Цуюри",
+      "hook": "Маған сенген адам жоғалғаннан кейін, оның орнын басар біреуді жай ғана таңдай салу мүмкін болмады.",
+      "contrast": "Химэноны жоғалтқан соң оның артында қалғанын көреді. · Канаэ мен Синобудың ықпалы оның шешімдерінде қалады.",
+      "deck": "Anime Mix",
+      "id": "p156"
+    },
+    {
+      "a": "Hunter × Hunter / Хисока",
+      "b": "One Piece / Ло Трафальгар",
+      "hook": "Жеңіске жеткендей көрінген қарсыласым маңызды шартты кеш байқады.",
+      "contrast": "Серпімді аурасын білдіртпей жабыстырады. · Операциялық кеңістігінде заттар мен адамдарды алмастырады.",
+      "deck": "Anime Mix",
+      "id": "p157"
+    },
+    {
+      "a": "Attack on Titan / Жан Кирштейн",
+      "b": "My Hero Academia / Хокс",
+      "hook": "Өзіме сенген бір адамды қорғау үшін маған бұйрық берген жақпен келіспеуге тура келді.",
+      "contrast": "Қауіпсіз өмірден бас тартып Барлаушыларды таңдады. · Жасырын миссиясында Твайсқа жеке жақындығымен күресті.",
+      "deck": "Anime Mix",
+      "id": "p158"
+    },
+    {
+      "a": "Black Clover / Ями Сукэхиро",
+      "b": "Food Wars! / Джоичиро Юкихира",
+      "hook": "Маған берілген атаққа қарап, жұрт келесі ұрпақтан не күту керегін шешеді.",
+      "contrast": "Бұқалар капитаны жұрт шеттеткен адамдардан жасақ құрды. · Аңызға айналған аспаз ұлын Тоцукиге жіберді.",
+      "deck": "Anime Mix",
+      "id": "p185"
+    },
+    {
+      "a": "Avatar: The Last Airbender / Зуко",
+      "b": "Tokyo Ghoul / Тоука Кирисима",
+      "hook": "Менімен бірге өскен бала бір күні өзім қорғауға тиіс жақтың қарсысына шықты.",
+      "contrast": "Азуламен бір әулеттен шықса да соңында оған қарсы тұрды. · Інісі Аято Аогириге қосылды.",
+      "deck": "Anime Mix",
+      "id": "p198"
+    },
+    {
+      "a": "Kaiju No. 8 / Мина Асиро",
+      "b": "Jujutsu Kaisen / Май Дзэнин",
+      "hook": "Ұрыс басталғанда бірден жақын барсам, өзімнің ең үлкен артықшылығымды жоғалтамын.",
+      "contrast": "Ірі кайдзюге алыс қашықтан ауыр қарумен атады. · Револьвері және жасырылған қосымша оғы бар.",
+      "deck": "Anime Mix",
+      "id": "p305"
+    },
+    {
+      "a": "Dororo / Хяккимару",
+      "b": "Chainsaw Man / Дэндзи",
+      "hook": "Менің өмірімде бір келісім бар: одан алатын күштің бағасы бірден көріне бермейді.",
+      "contrast": "Әкесінің жындармен келісімінің құнын оның денесі төледі. · Почитамен армандарын көрсету жөнінде келісім жасасты.",
+      "deck": "Anime Mix",
+      "id": "p161"
+    },
+    {
+      "a": "Violet Evergarden / Клара Магнолия",
+      "b": "Attack on Titan / Гриша Йегер",
+      "hook": "Менен жұртқа қалған мәтінді оқыған адам оның не үшін дәл сол кезде жазылғанын кейін түсінеді.",
+      "contrast": "Қызының болашақ туған күндеріне хат дайындады. · Жертөледегі жазбалар сыртқы әлем туралы шындықты ашты.",
+      "deck": "Anime Mix",
+      "id": "p272"
+    },
+    {
+      "a": "Your Name / Мицуха Миямидзу",
+      "b": "One Piece / Брук",
+      "hook": "Өткен өмірімдегі бір адаммен қайта кездесуге деген үміт бүгін не істейтінімді белгілейді.",
+      "contrast": "Байланысы үзілген Такиді іздейді. · Лабунға қайтып бару жөнінде уәде берген.",
+      "deck": "Anime Mix",
+      "id": "p388"
+    },
+    {
+      "a": "Food Wars! / Сома Юкихира",
+      "b": "My Hero Academia / Мирио Тогата",
+      "hook": "Мені ұстазымнан ажырататын нәрсе — оның әдісін қаншалық дәл қайталайтыным емес, шегінен қай жерде шығатыным.",
+      "contrast": "Әкесінің асханасы оған тәжірибе жасауды үйретті. · Найт Айдың тәрбиесі оны Эриді қорғау таңдауына алып келді.",
+      "deck": "Anime Mix",
+      "id": "p164"
+    },
+    {
+      "a": "Kaiju No. 8 / Кономи Оконоги",
+      "b": "Black Clover / Финрал Рулакейс",
+      "hook": "Командам менсіз де шайқаса алады. Бірақ керекті ақпаратты дәл уақытында жеткізбесем, артық күш көмектеспейді.",
+      "contrast": "Операциялар кезінде үшінші дивизионға байланыс пен талдау береді. · Кеңістіктік сиқырмен команданың орын ауыстыруын басқарады.",
+      "deck": "Anime Mix",
+      "id": "p345"
+    },
+    {
+      "a": "Tokyo Ghoul / Хайсэ Сасаки",
+      "b": "My Hero Academia / Шинсо Хитоси",
+      "hook": "Бір ұйымға кіргенде адамдар менің тегімді не денемнің табиғатын білсе, дәл солай қабылдамас еді.",
+      "contrast": "Тергеушілер қатарындағы өмірі Канэкидің жоғалған есімен байланысты. · Адамдар оның миға ықпал ететін қабілетін зұлымға лайық көрді.",
+      "deck": "Anime Mix",
+      "id": "p193"
+    },
+    {
+      "a": "Baki / Баки Ханма",
+      "b": "Black Clover / Ноэль Сильва",
+      "hook": "Бала кезімнен әкем қойған өлшеммен бәсекелестім. Өз күшімді дәлелдеу үйдегі сол әңгімені жалғастырды.",
+      "contrast": "Баки әкесі Юдзиромен шайқасуға дайындалды. · Ноэльдің күшіне бастапқыда өз әулеті күмән келтірді.",
+      "deck": "Anime Mix",
+      "id": "p461"
+    },
+    {
+      "a": "Solo Leveling / Эсиль Радиру",
+      "b": "Hunter × Hunter / Кайт",
+      "hook": "Жекпе-жек алдында қарсыласым мені адам ретінде таныса, менің қай жақта екенімді анықтау оған қиындайды.",
+      "contrast": "Жын әулетінен шықса да Джинуге жол көрсетеді. · Химера құмырсқаларымен шайқасқаннан кейін өзі жаңа денеге келді.",
+      "deck": "Anime Mix",
+      "id": "p181"
+    },
+    {
+      "a": "The Case Study of Vanitas / Жанна",
+      "b": "Demon Slayer / Гию Томиока",
+      "hook": "Маған сенген адам жоғалғаннан кейін, оның орнын басар біреуді жай ғана таңдай салу мүмкін болмады.",
+      "contrast": "Лукаға қорғаушы ретінде адал. · Сабитодан айырылуы өзін бағанаға лайық санауына кедергі болды.",
+      "deck": "Anime Mix",
+      "id": "p182"
+    },
+    {
+      "a": "Hunter × Hunter / Киллуа Золдик",
+      "b": "Toilet-bound Hanako-kun / Юги Аманэ",
+      "hook": "Менімен бірге өскен бала бір күні өзім қорғауға тиіс жақтың қарсысына шықты.",
+      "contrast": "Иллуми отбасылық бақылауды сақтағысы келді. · Егізі Цукасамен болған оқиға Ханаконың өткенінің өзегі.",
+      "deck": "Anime Mix",
+      "id": "p250"
+    },
+    {
+      "a": "Death Note / Лоулайт L",
+      "b": "Attack on Titan / Армин Арлерт",
+      "hook": "Өзіме керек жауапты табу үшін қарсы адамның жүзін емес, қандай қадам жасайтынын бақылаймын.",
+      "contrast": "L тікелей эфирдегі жалған тұлғамен Кираның орнын тарылтты. · Армин жаудың мақсатын оның кімді қуғанынан болжайды.",
+      "deck": "Anime Mix",
+      "id": "p307"
+    },
+    {
+      "a": "Avatar: The Last Airbender / Айро",
+      "b": "Jujutsu Kaisen / Годжо Сатору",
+      "hook": "Маған берілген атаққа қарап, жұрт келесі ұрпақтан не күту керегін шешеді.",
+      "contrast": "Батыс айдаһары атанған ұстаз Зукоға басқа жолды көрсетті. · Ең күшті сиқыршы жаңа ұрпақты тәрбиелеуге көңіл бөлді.",
+      "deck": "Anime Mix",
+      "id": "p455"
+    },
+    {
+      "a": "Rascal Does Not Dream / Сакута Адзусагава",
+      "b": "Rascal Does Not Dream / Май Сакурадзима",
+      "hook": "Басқалар көрмеген өзгерісті бірінші байқасам да, оны сөзбен дәлелдеу қиын.",
+      "contrast": "Көпшілік байқамаған Майды кітапханада көрді. · Қоғам бірте-бірте оның барын байқамай қалды.",
+      "deck": "Anime Mix",
+      "id": "p477"
+    },
+    {
+      "a": "Demon Slayer / Синобу Кочо",
+      "b": "The Case Study of Vanitas / Ванитас",
+      "hook": "Менің кәсібімде қолдың дәлдігі маңызды. Бір ғана қателік қарсы алдымдағы адамның тағдырын өзгертеді.",
+      "contrast": "Шаншумен у енгізеді. · Бұзылған есімнен туған дертті кітаппен емдейді.",
+      "deck": "Anime Mix",
+      "id": "p252"
+    },
+    {
+      "a": "The Promised Neverland / Эмма",
+      "b": "One Piece / Санджи",
+      "hook": "Үйдегілердің қолына толық шындық түссе, менің ойластырған қашу жолым жабылады.",
+      "contrast": "Балаларды Грейс Филдтен алып шығуды ұйымдастырды. · Бала кезінде Рэйдзю оған әулетінен кетуге мүмкіндік берді.",
+      "deck": "Anime Mix",
+      "id": "p325"
+    },
+    {
+      "a": "Dororo / Дайго Кагэмицу",
+      "b": "Chainsaw Man / Химэно",
+      "hook": "Менің өмірімде бір келісім бар: одан алатын күштің бағасы бірден көріне бермейді.",
+      "contrast": "Иелігінің гүлденуі үшін жындарға өз баласын құрбан етті. · Елес жынға көзі мен кейін бүкіл денесін ұсынды.",
+      "deck": "Anime Mix",
+      "id": "p369"
+    },
+    {
+      "a": "Food Wars! / Такуми Альдини",
+      "b": "Kaiju No. 8 / Кикору Синомия",
+      "hook": "Жарыс басталмай тұрып адамдар менің отбасым туралы естіген. Бұл жеңіске дайындықтың орнына жүрмеді.",
+      "contrast": "Егізімен бірге отбасылық итальян асханасынан келді. · Ата-анасының Қорғаныс жасағындағы беделі үлкен үміт жүктеді.",
+      "deck": "Anime Mix",
+      "id": "p199"
+    },
+    {
+      "a": "One Piece / Нами",
+      "b": "Avatar: The Last Airbender / Сокка",
+      "hook": "Командам менсіз де шайқаса алады. Бірақ керекті ақпаратты дәл уақытында жеткізбесем, артық күш көмектеспейді.",
+      "contrast": "Ауа райын оқып, бағыт белгілейді. · Сиқыры жоқ болса да топқа жоспар құрады.",
+      "deck": "Anime Mix",
+      "id": "p163"
+    },
+    {
+      "a": "Jujutsu Kaisen / Махито",
+      "b": "My Hero Academia / Кай Тисаки",
+      "hook": "Адамға жанасу мен үшін жай қимыл емес: бірнеше секундтан кейін оның денесі мүлде басқа күйде болады.",
+      "contrast": "Жан пішінін өзгертіп денені қайта қалыптайды. · Зат пен денені бөлшектеп қайта жинайды.",
+      "deck": "Anime Mix",
+      "id": "p309"
+    },
+    {
+      "a": "Hunter × Hunter / Морел Маккарнаси",
+      "b": "Black Clover / Рилл Буамортье",
+      "hook": "Көрініп тұрған қарсыластан бұрын оның жанында не қалдырғанын тексеру керек.",
+      "contrast": "Түтіннен басқарылатын фигуралар жасайды. · Сурет сиқырымен күрделі нысандарды жасайды.",
+      "deck": "Anime Mix",
+      "id": "p176"
+    },
+    {
+      "a": "Attack on Titan / Эрен Йегер",
+      "b": "Demon Slayer / Тандзиро Камадо",
+      "hook": "Керек нәтижеге бір сәтте жету үшін өз денем төлейтін бағаны саналы түрде қабылдадым.",
+      "contrast": "Титанға айналу үшін өзіне жара салады. · Алғашқы Хиноками Кагура денесіне ауыр салмақ түсірді.",
+      "deck": "Anime Mix",
+      "id": "p282"
+    },
+    {
+      "a": "Food Wars! / Мэгуми Тадокоро",
+      "b": "Avatar: The Last Airbender / Тофф Бейфонг",
+      "hook": "Тәжірибелі адам мені әлсіз көрді. Ол менің ұсақ белгілерден не түсінетінімді есепке алмады.",
+      "contrast": "Қонақтың жағдайын ескеріп жайлы тағам әзірлейді. · Жер дірілін сезіп қозғалысты оқиды.",
+      "deck": "Anime Mix",
+      "id": "p463"
+    },
+    {
+      "a": "One Piece / Эдвард Ньюгейт",
+      "b": "Jujutsu Kaisen / Масамити Яга",
+      "hook": "Ізбасарларым менің қаншалық күшті екенімді ғана емес, олардың атынан қандай шешім қабылдайтынымды да бақылады.",
+      "contrast": "Экипажын отбасы деп атап, Эйсті құтқаруға шықты. · Мектеп директоры әрі қарғыс қуыршақтарын жасаушы.",
+      "deck": "Anime Mix",
+      "id": "p243"
+    },
+    {
+      "a": "Attack on Titan / Райнер Браун",
+      "b": "Black Clover / Грэй",
+      "hook": "Бір ұйымға кіргенде адамдар менің тегімді не денемнің табиғатын білсе, дәл солай қабылдамас еді.",
+      "contrast": "Кадет қатарында жауынгерлік миссиясын жасырды. · Қара бұқалар оның таныс бейнесі нағыз келбеті емес екенін кейін көреді.",
+      "deck": "Anime Mix",
+      "id": "p219"
+    },
+    {
+      "a": "My Hero Academia / Леди Наган",
+      "b": "Hunter × Hunter / Поккл",
+      "hook": "Ұрыс басталғанда бірден жақын барсам, өзімнің ең үлкен артықшылығымды жоғалтамын.",
+      "contrast": "Винтовка қабілеті мен арнайы оқтарын пайдаланады. · Аурадан түрлі қасиеті бар жебелер жасайды.",
+      "deck": "Anime Mix",
+      "id": "p357"
+    },
+    {
+      "a": "Attack on Titan / Энни Леонхарт",
+      "b": "Tokyo Ghoul / Судзуя Джузо",
+      "hook": "Жекпе-жек алдында қарсыласым мені адам ретінде таныса, менің қай жақта екенімді анықтау оған қиындайды.",
+      "contrast": "Қарсы жақтың адамымен жаттығып, кейін соғысады. · Оны гуль тәрбиелеп, кейін өзі тергеуші болды.",
+      "deck": "Anime Mix",
+      "id": "p490"
+    },
+    {
+      "a": "Hunter × Hunter / Меруем",
+      "b": "Demon Slayer / Кагая Убуясики",
+      "hook": "Ізбасарларым менің қаншалық күшті екенімді ғана емес, олардың атынан қандай шешім қабылдайтынымды да бақылады.",
+      "contrast": "Комүгимен партиялар оның патша түсінігін өзгертті. · Өз үйін Мудзанға қарсы жоспардың бөлігі етті.",
+      "deck": "Anime Mix",
+      "id": "p373"
+    },
+    {
+      "a": "One Piece / Тони Тони Чоппер",
+      "b": "Food Wars! / Акира Хаяма",
+      "hook": "Менің кәсібімде қолдың дәлдігі маңызды. Бір ғана қателік қарсы алдымдағы адамның тағдырын өзгертеді.",
+      "contrast": "Команда дәрігері ретінде ем тәсілін таңдайды. · Дәмдеуіш пен хош иісті аса дәл басқарады.",
+      "deck": "Anime Mix",
+      "id": "p500"
+    },
+    {
+      "a": "My Hero Academia / Айзава Шота",
+      "b": "Kakegurui / Юмеко Джабами",
+      "hook": "Жеңіске жеткендей көрінген қарсыласым маңызды шартты кеш байқады.",
+      "contrast": "Көзі нысананы көріп тұрған кезде қабілетін өшіреді. · Қарсы тараптың қулық механизмін ашса да ойынды жалғастыра алады.",
+      "deck": "Anime Mix",
+      "id": "p287"
+    },
+    {
+      "a": "My Hero Academia / Олл Майт",
+      "b": "One Piece / Сильверс Рэйли",
+      "hook": "Маған берілген атаққа қарап, жұрт келесі ұрпақтан не күту керегін шешеді.",
+      "contrast": "Бейбітшілік символы болған соң өзінен кейінгі мұрагерді таңдады. · Бұрынғы қарақшы патшаның серігі Луффиді хакиге үйретті.",
+      "deck": "Anime Mix",
+      "id": "p341"
+    },
+    {
+      "a": "One Piece / Канджуро",
+      "b": "My Hero Academia / Твайс",
+      "hook": "Көрініп тұрған қарсыластан бұрын оның жанында не қалдырғанын тексеру керек.",
+      "contrast": "Салған суреттерін тірілтеді. · Деректерін білетін нысандардың көшірмелерін жасайды.",
+      "deck": "Anime Mix",
+      "id": "p486"
+    },
+    {
+      "a": "My Hero Academia / Томура Сигараки",
+      "b": "Avatar: The Legend of Korra / Амон",
+      "hook": "Адамға жанасу мен үшін жай қимыл емес: бірнеше секундтан кейін оның денесі мүлде басқа күйде болады.",
+      "contrast": "Жанасудан ыдыратады. · Қан магиясы арқылы өзгенің магиясын бұғаттайды.",
+      "deck": "Anime Mix",
+      "id": "p257"
+    },
+    {
+      "a": "Hunter × Hunter / Гон Фрикс",
+      "b": "Your Name / Мицуха Миямидзу",
+      "hook": "Өткен өмірімдегі бір адаммен қайта кездесуге деген үміт бүгін не істейтінімді белгілейді.",
+      "contrast": "Әкесін іздеп аңшы емтиханына келді. · Байланысы үзілген Такиді іздейді.",
+      "deck": "Anime Mix",
+      "id": "p470"
+    },
+    {
+      "a": "Violet Evergarden / Клара Магнолия",
+      "b": "One Piece / Нико Робин",
+      "hook": "Менен жұртқа қалған мәтінді оқыған адам оның не үшін дәл сол кезде жазылғанын кейін түсінеді.",
+      "contrast": "Қызының болашақ туған күндеріне хат дайындады. · Понеглифтер арқылы өткен заманның хабарын оқиды.",
+      "deck": "Anime Mix",
+      "id": "p298"
+    },
+    {
+      "a": "Baki / Баки Ханма",
+      "b": "My Hero Academia / Шото Тодороки",
+      "hook": "Бала кезімнен әкем қойған өлшеммен бәсекелестім. Өз күшімді дәлелдеу үйдегі сол әңгімені жалғастырды.",
+      "contrast": "Баки әкесі Юдзиромен шайқасуға дайындалды. · Шото спорт фестивалінде әкесінен қалған жалынды қолдану туралы шешім қабылдады.",
+      "deck": "Anime Mix",
+      "id": "p270"
+    },
+    {
+      "a": "The Promised Neverland / Рэй",
+      "b": "One Piece / Фудзитора",
+      "hook": "Өзіме сенген бір адамды қорғау үшін маған бұйрық берген жақпен келіспеуге тура келді.",
+      "contrast": "Изабеллаға мәлімет бере тұра балаларға көмектесті. · Дрессроза оқиғасында биліктің беделінен шындықты жоғары қойды.",
+      "deck": "Anime Mix",
+      "id": "p454"
+    },
+    {
+      "a": "Attack on Titan / Микаса Аккерман",
+      "b": "Toilet-bound Hanako-kun / Юги Аманэ",
+      "hook": "Менімен бірге өскен бала бір күні өзім қорғауға тиіс жақтың қарсысына шықты.",
+      "contrast": "Эренге жақындығы оның соңғы таңдауын ауырлатты. · Егізі Цукасамен болған оқиға Ханаконың өткенінің өзегі.",
+      "deck": "Anime Mix",
+      "id": "p354"
+    },
+    {
+      "a": "The Case Study of Vanitas / Жанна",
+      "b": "Attack on Titan / Леви Аккерман",
+      "hook": "Маған сенген адам жоғалғаннан кейін, оның орнын басар біреуді жай ғана таңдай салу мүмкін болмады.",
+      "contrast": "Лукаға қорғаушы ретінде адал. · Эрвинге берген уәдесі Зикпен есеп айырысуына ықпал етті.",
+      "deck": "Anime Mix",
+      "id": "p312"
+    },
+    {
+      "a": "Dororo / Дороро",
+      "b": "Hunter × Hunter / Комүги",
+      "hook": "Тәжірибелі адам мені әлсіз көрді. Ол менің ұсақ белгілерден не түсінетінімді есепке алмады.",
+      "contrast": "Көшеде тіршілік етуі адамдардың ниетін байқауға үйретті. · Көзі көрмесе де гунгидегі ықтимал жүрістерді оқиды.",
+      "deck": "Anime Mix",
+      "id": "p327"
+    },
+    {
+      "a": "Baki / Джек Ханма",
+      "b": "My Hero Academia / Тэнья Иида",
+      "hook": "Жарыс басталмай тұрып адамдар менің отбасым туралы естіген. Бұл жеңіске дайындықтың орнына жүрмеді.",
+      "contrast": "Юдзироның ұлы ретінде денесін шегіне дейін өзгертеді. · Инжениум атты қаһармандық мұраны ағасынан қабылдайды.",
+      "deck": "Anime Mix",
+      "id": "p329"
+    },
+    {
+      "a": "Kaiju No. 8 / Мина Асиро",
+      "b": "One Piece / Усопп",
+      "hook": "Ұрыс басталғанда бірден жақын барсам, өзімнің ең үлкен артықшылығымды жоғалтамын.",
+      "contrast": "Ірі кайдзюге алыс қашықтан ауыр қарумен атады. · Мергендік пен дайындаған оққа сүйенеді.",
+      "deck": "Anime Mix",
+      "id": "p409"
+    },
+    {
+      "a": "My Hero Academia / Момо Яоёродзу",
+      "b": "Avatar: The Last Airbender / Сокка",
+      "hook": "Командам менсіз де шайқаса алады. Бірақ керекті ақпаратты дәл уақытында жеткізбесем, артық күш көмектеспейді.",
+      "contrast": "Жағдайды талдап, командасына қажет жабдық жасайды. · Сиқыры жоқ болса да топқа жоспар құрады.",
+      "deck": "Anime Mix",
+      "id": "p319"
+    },
+    {
+      "a": "Solo Leveling / Сон Джину",
+      "b": "Violet Evergarden / Вайолет Эвергарден",
+      "hook": "Екінші мүмкіндік пайда болғанда, бұрынғы шектеуді жеңу үшін денемді қайта үйреттім.",
+      "contrast": "Күнделікті тапсырмалар күшін өзгертті. · Протез қолдармен теруді үйренді.",
+      "deck": "Anime Mix",
+      "id": "p342"
+    },
+    {
+      "a": "Death Note / Лайт Ягами",
+      "b": "Your Name / Таки Татибана",
+      "hook": "Мен ережені бұзғанымды жұрт түсінгенше, іздеген адамымның атын біліп үлгеруім керек.",
+      "contrast": "Дәптерді қолдану үшін нысананың аты мен жүзін білуі қажет. · Мицуханы іздегенде есімін ұстап қала алмайды.",
+      "deck": "Anime Mix",
+      "id": "p378"
+    },
+    {
+      "a": "Rascal Does Not Dream / Сакута Адзусагава",
+      "b": "Toilet-bound Hanako-kun / Нэнэ Ясиро",
+      "hook": "Басқалар көрмеген өзгерісті бірінші байқасам да, оны сөзбен дәлелдеу қиын.",
+      "contrast": "Көпшілік байқамаған Майды кітапханада көрді. · Кәдімгі оқушы ретінде мектептің тылсым құбылыстарына араласады.",
+      "deck": "Anime Mix",
+      "id": "p188"
+    },
+    {
+      "a": "Chainsaw Man / Макима",
+      "b": "Death Note / Лоулайт L",
+      "hook": "Өзіме керек жауапты табу үшін қарсы адамның жүзін емес, қандай қадам жасайтынын бақылаймын.",
+      "contrast": "Макима Дэндзиге деген ықыласын бақылау құралына айналдырады. · L тікелей эфирдегі жалған тұлғамен Кираның орнын тарылтты.",
+      "deck": "Anime Mix",
+      "id": "p359"
+    },
+    {
+      "a": "Avatar: The Last Airbender / Аанг",
+      "b": "Kaiju No. 8 / Кикору Синомия",
+      "hook": "Мені ұстазымнан ажырататын нәрсе — оның әдісін қаншалық дәл қайталайтыным емес, шегінен қай жерде шығатыным.",
+      "contrast": "Озайды тоқтатуда бұрынғы Аватарлардың кеңесінен өзге жол тапты. · Анасының мұрасын иеленіп, өз жауынгерлік жолын жалғастырды.",
+      "deck": "Anime Mix",
+      "id": "p268"
+    },
+    {
+      "a": "Solo Leveling / Эсиль Радиру",
+      "b": "Tokyo Ghoul / Судзуя Джузо",
+      "hook": "Жекпе-жек алдында қарсыласым мені адам ретінде таныса, менің қай жақта екенімді анықтау оған қиындайды.",
+      "contrast": "Жын әулетінен шықса да Джинуге жол көрсетеді. · Оны гуль тәрбиелеп, кейін өзі тергеуші болды.",
+      "deck": "Anime Mix",
+      "id": "p259"
+    },
+    {
+      "a": "Dororo / Дайго Кагэмицу",
+      "b": "Chainsaw Man / Аки Хаякава",
+      "hook": "Менің өмірімде бір келісім бар: одан алатын күштің бағасы бірден көріне бермейді.",
+      "contrast": "Иелігінің гүлденуі үшін жындарға өз баласын құрбан етті. · Бірнеше жынмен келісім жасады.",
+      "deck": "Anime Mix",
+      "id": "p213"
+    },
+    {
+      "a": "Rascal Does Not Dream / Рио Футаба",
+      "b": "The Case Study of Vanitas / Ноэ Архивист",
+      "hook": "Басқалар көрмеген өзгерісті бірінші байқасам да, оны сөзбен дәлелдеу қиын.",
+      "contrast": "Синдром салдарынан екі нұсқасы қатар өмір сүрді. · Қан арқылы өзгенің естелігін көре алады.",
+      "deck": "Anime Mix",
+      "id": "p266"
+    },
+    {
+      "a": "Jujutsu Kaisen / Мэгуми Фусигуро",
+      "b": "Kakegurui / Юмеко Джабами",
+      "hook": "Жеңіске жеткендей көрінген қарсыласым маңызды шартты кеш байқады.",
+      "contrast": "Көлеңкелерді шабуыл мен жасырын орын ретінде пайдаланады. · Қарсы тараптың қулық механизмін ашса да ойынды жалғастыра алады.",
+      "deck": "Anime Mix",
+      "id": "p491"
+    },
+    {
+      "a": "Kaiju No. 8 / Кафка Хибино",
+      "b": "Tokyo Ghoul / Хайсэ Сасаки",
+      "hook": "Бір ұйымға кіргенде адамдар менің тегімді не денемнің табиғатын білсе, дәл солай қабылдамас еді.",
+      "contrast": "Қорғаныс жасағында кайдзю тұлғасын жасырды. · Тергеушілер қатарындағы өмірі Канэкидің жоғалған есімен байланысты.",
+      "deck": "Anime Mix",
+      "id": "p167"
+    },
+    {
+      "a": "The Promised Neverland / Эмма",
+      "b": "Hunter × Hunter / Киллуа Золдик",
+      "hook": "Үйдегілердің қолына толық шындық түссе, менің ойластырған қашу жолым жабылады.",
+      "contrast": "Балаларды Грейс Филдтен алып шығуды ұйымдастырды. · Аллуканы үйдегі шектеулерден алып шықты.",
+      "deck": "Anime Mix",
+      "id": "p273"
+    },
+    {
+      "a": "Food Wars! / Эрина Накири",
+      "b": "Black Clover / Ноэль Сильва",
+      "hook": "Бала кезімнен әкем қойған өлшеммен бәсекелестім. Өз күшімді дәлелдеу үйдегі сол әңгімені жалғастырды.",
+      "contrast": "Эрина әкесінің аспаздық идеологиясына қарсы шықты. · Ноэльдің күшіне бастапқыда өз әулеті күмән келтірді.",
+      "deck": "Anime Mix",
+      "id": "p218"
+    },
+    {
+      "a": "Food Wars! / Сома Юкихира",
+      "b": "Demon Slayer / Тандзиро Камадо",
+      "hook": "Мені ұстазымнан ажырататын нәрсе — оның әдісін қаншалық дәл қайталайтыным емес, шегінен қай жерде шығатыным.",
+      "contrast": "Әкесінің асханасы оған тәжірибе жасауды үйретті. · Урокодакиден су тынысын үйренді, кейін отбасылық биді қолданды.",
+      "deck": "Anime Mix",
+      "id": "p294"
+    },
+    {
+      "a": "Jujutsu Kaisen / Махито",
+      "b": "Avatar: The Legend of Korra / Амон",
+      "hook": "Адамға жанасу мен үшін жай қимыл емес: бірнеше секундтан кейін оның денесі мүлде басқа күйде болады.",
+      "contrast": "Жан пішінін өзгертіп денені қайта қалыптайды. · Қан магиясы арқылы өзгенің магиясын бұғаттайды.",
+      "deck": "Anime Mix",
+      "id": "p179"
+    },
+    {
+      "a": "Dororo / Хяккимару",
+      "b": "Chainsaw Man / Химэно",
+      "hook": "Менің өмірімде бір келісім бар: одан алатын күштің бағасы бірден көріне бермейді.",
+      "contrast": "Әкесінің жындармен келісімінің құнын оның денесі төледі. · Елес жынға көзі мен кейін бүкіл денесін ұсынды.",
+      "deck": "Anime Mix",
+      "id": "p395"
+    },
+    {
+      "a": "Attack on Titan / Жан Кирштейн",
+      "b": "Avatar: The Last Airbender / Зуко",
+      "hook": "Өзіме сенген бір адамды қорғау үшін маған бұйрық берген жақпен келіспеуге тура келді.",
+      "contrast": "Қауіпсіз өмірден бас тартып Барлаушыларды таңдады. · От елінен кетіп, Аангты жаттықтырды.",
+      "deck": "Anime Mix",
+      "id": "p210"
+    },
+    {
+      "a": "The Case Study of Vanitas / Ванитас",
+      "b": "Food Wars! / Акира Хаяма",
+      "hook": "Менің кәсібімде қолдың дәлдігі маңызды. Бір ғана қателік қарсы алдымдағы адамның тағдырын өзгертеді.",
+      "contrast": "Бұзылған есімнен туған дертті кітаппен емдейді. · Дәмдеуіш пен хош иісті аса дәл басқарады.",
+      "deck": "Anime Mix",
+      "id": "p330"
+    },
+    {
+      "a": "Food Wars! / Такуми Альдини",
+      "b": "Baki / Кацүми Ороти",
+      "hook": "Жарыс басталмай тұрып адамдар менің отбасым туралы естіген. Бұл жеңіске дайындықтың орнына жүрмеді.",
+      "contrast": "Егізімен бірге отбасылық итальян асханасынан келді. · Доппо Оро́тидің асыранды ұлы және каратэші.",
+      "deck": "Anime Mix",
+      "id": "p499"
+    },
+    {
+      "a": "The Promised Neverland / Норман",
+      "b": "Hunter × Hunter / Курапика",
+      "hook": "Өзіме керек жауапты табу үшін қарсы адамның жүзін емес, қандай қадам жасайтынын бақылаймын.",
+      "contrast": "Норман Изабелланың күдігін ескеріп қашу жоспарын құрды. · Курапика тізбек арқылы жауаптың шындығын тексере алады.",
+      "deck": "Anime Mix",
+      "id": "p430"
+    },
+    {
+      "a": "Black Clover / Юлий Новахроно",
+      "b": "Jujutsu Kaisen / Масамити Яга",
+      "hook": "Ізбасарларым менің қаншалық күшті екенімді ғана емес, олардың атынан қандай шешім қабылдайтынымды да бақылады.",
+      "contrast": "Сиқыршы патша ретінде патшалық тұрғындарын қорғады. · Мектеп директоры әрі қарғыс қуыршақтарын жасаушы.",
+      "deck": "Anime Mix",
+      "id": "p269"
+    },
+    {
+      "a": "Hunter × Hunter / Гон Фрикс",
+      "b": "Attack on Titan / Эрен Йегер",
+      "hook": "Керек нәтижеге бір сәтте жету үшін өз денем төлейтін бағаны саналы түрде қабылдадым.",
+      "contrast": "Питуға қарсы болашақ күшін құрбан етті. · Титанға айналу үшін өзіне жара салады.",
+      "deck": "Anime Mix",
+      "id": "p360"
+    },
+    {
+      "a": "Avatar: The Last Airbender / Тофф Бейфонг",
+      "b": "Demon Slayer / Зэницу Агацума",
+      "hook": "Тәжірибелі адам мені әлсіз көрді. Ол менің ұсақ белгілерден не түсінетінімді есепке алмады.",
+      "contrast": "Жер дірілін сезіп қозғалысты оқиды. · Есту қабілетімен өзге адам байқамаған дыбысты ажыратады.",
+      "deck": "Anime Mix",
+      "id": "p301"
+    },
+    {
+      "a": "One Piece / Нико Робин",
+      "b": "Attack on Titan / Гриша Йегер",
+      "hook": "Менен жұртқа қалған мәтінді оқыған адам оның не үшін дәл сол кезде жазылғанын кейін түсінеді.",
+      "contrast": "Понеглифтер арқылы өткен заманның хабарын оқиды. · Жертөледегі жазбалар сыртқы әлем туралы шындықты ашты.",
+      "deck": "Anime Mix",
+      "id": "p376"
+    },
+    {
+      "a": "Black Clover / Ями Сукэхиро",
+      "b": "Jujutsu Kaisen / Годжо Сатору",
+      "hook": "Маған берілген атаққа қарап, жұрт келесі ұрпақтан не күту керегін шешеді.",
+      "contrast": "Бұқалар капитаны жұрт шеттеткен адамдардан жасақ құрды. · Ең күшті сиқыршы жаңа ұрпақты тәрбиелеуге көңіл бөлді.",
+      "deck": "Anime Mix",
+      "id": "p393"
+    },
+    {
+      "a": "Attack on Titan / Микаса Аккерман",
+      "b": "Tokyo Ghoul / Тоука Кирисима",
+      "hook": "Менімен бірге өскен бала бір күні өзім қорғауға тиіс жақтың қарсысына шықты.",
+      "contrast": "Эренге жақындығы оның соңғы таңдауын ауырлатты. · Інісі Аято Аогириге қосылды.",
+      "deck": "Anime Mix",
+      "id": "p464"
+    },
+    {
+      "a": "Attack on Titan / Армин Арлерт",
+      "b": "Kaiju No. 8 / Кономи Оконоги",
+      "hook": "Командам менсіз де шайқаса алады. Бірақ керекті ақпаратты дәл уақытында жеткізбесем, артық күш көмектеспейді.",
+      "contrast": "Жау әрекетін талдап, жоспарын командаластарына жеткізеді. · Операциялар кезінде үшінші дивизионға байланыс пен талдау береді.",
+      "deck": "Anime Mix",
+      "id": "p189"
+    },
+    {
+      "a": "Attack on Titan / Леви Аккерман",
+      "b": "Demon Slayer / Канао Цуюри",
+      "hook": "Маған сенген адам жоғалғаннан кейін, оның орнын басар біреуді жай ғана таңдай салу мүмкін болмады.",
+      "contrast": "Эрвинге берген уәдесі Зикпен есеп айырысуына ықпал етті. · Канаэ мен Синобудың ықпалы оның шешімдерінде қалады.",
+      "deck": "Anime Mix",
+      "id": "p286"
+    },
+    {
+      "a": "Jujutsu Kaisen / Май Дзэнин",
+      "b": "Hunter × Hunter / Поккл",
+      "hook": "Ұрыс басталғанда бірден жақын барсам, өзімнің ең үлкен артықшылығымды жоғалтамын.",
+      "contrast": "Револьвері және жасырылған қосымша оғы бар. · Аурадан түрлі қасиеті бар жебелер жасайды.",
+      "deck": "Anime Mix",
+      "id": "p201"
+    },
+    {
+      "a": "Violet Evergarden / Вайолет Эвергарден",
+      "b": "One Piece / Брук",
+      "hook": "Өткен өмірімдегі бір адаммен қайта кездесуге деген үміт бүгін не істейтінімді белгілейді.",
+      "contrast": "Гилберттің тағдыры мен соңғы сөздері оның сапарын бағыттайды. · Лабунға қайтып бару жөнінде уәде берген.",
+      "deck": "Anime Mix",
+      "id": "p232"
+    },
+    {
+      "a": "Black Clover / Грэй",
+      "b": "My Hero Academia / Шинсо Хитоси",
+      "hook": "Бір ұйымға кіргенде адамдар менің тегімді не денемнің табиғатын білсе, дәл солай қабылдамас еді.",
+      "contrast": "Қара бұқалар оның таныс бейнесі нағыз келбеті емес екенін кейін көреді. · Адамдар оның миға ықпал ететін қабілетін зұлымға лайық көрді.",
+      "deck": "Anime Mix",
+      "id": "p349"
+    },
+    {
+      "a": "Solo Leveling / Сон Джину",
+      "b": "My Hero Academia / Идзуку Мидория",
+      "hook": "Екінші мүмкіндік пайда болғанда, бұрынғы шектеуді жеңу үшін денемді қайта үйреттім.",
+      "contrast": "Күнделікті тапсырмалар күшін өзгертті. · One For All қабылдау үшін жағажайда жаттықты.",
+      "deck": "Anime Mix",
+      "id": "p418"
+    },
+    {
+      "a": "Rascal Does Not Dream / Май Сакурадзима",
+      "b": "Your Name / Таки Татибана",
+      "hook": "Басқалар көрмеген өзгерісті бірінші байқасам да, оны сөзбен дәлелдеу қиын.",
+      "contrast": "Қоғам бірте-бірте оның барын байқамай қалды. · Дене ауысу тәжірибесін басқалармен бірдей есіне түсіре алмайды.",
+      "deck": "Anime Mix",
+      "id": "p240"
+    },
+    {
+      "a": "One Piece / Канджуро",
+      "b": "Black Clover / Рилл Буамортье",
+      "hook": "Көрініп тұрған қарсыластан бұрын оның жанында не қалдырғанын тексеру керек.",
+      "contrast": "Салған суреттерін тірілтеді. · Сурет сиқырымен күрделі нысандарды жасайды.",
+      "deck": "Anime Mix",
+      "id": "p306"
+    },
+    {
+      "a": "Tokyo Ghoul / Амон Котаро",
+      "b": "Hunter × Hunter / Кайт",
+      "hook": "Жекпе-жек алдында қарсыласым мені адам ретінде таныса, менің қай жақта екенімді анықтау оған қиындайды.",
+      "contrast": "Канэкимен кездесулері гульдерді біржақты көруін өзгертеді. · Химера құмырсқаларымен шайқасқаннан кейін өзі жаңа денеге келді.",
+      "deck": "Anime Mix",
+      "id": "p452"
+    },
+    {
+      "a": "Avatar: The Last Airbender / Айро",
+      "b": "Food Wars! / Джоичиро Юкихира",
+      "hook": "Маған берілген атаққа қарап, жұрт келесі ұрпақтан не күту керегін шешеді.",
+      "contrast": "Батыс айдаһары атанған ұстаз Зукоға басқа жолды көрсетті. · Аңызға айналған аспаз ұлын Тоцукиге жіберді.",
+      "deck": "Anime Mix",
+      "id": "p263"
+    },
+    {
+      "a": "Hunter × Hunter / Хисока",
+      "b": "My Hero Academia / Айзава Шота",
+      "hook": "Жеңіске жеткендей көрінген қарсыласым маңызды шартты кеш байқады.",
+      "contrast": "Серпімді аурасын білдіртпей жабыстырады. · Көзі нысананы көріп тұрған кезде қабілетін өшіреді.",
+      "deck": "Anime Mix",
+      "id": "p415"
+    },
+    {
+      "a": "Demon Slayer / Синобу Кочо",
+      "b": "One Piece / Тони Тони Чоппер",
+      "hook": "Менің кәсібімде қолдың дәлдігі маңызды. Бір ғана қателік қарсы алдымдағы адамның тағдырын өзгертеді.",
+      "contrast": "Шаншумен у енгізеді. · Команда дәрігері ретінде ем тәсілін таңдайды.",
+      "deck": "Anime Mix",
+      "id": "p304"
+    },
+    {
+      "a": "My Hero Academia / Леди Наган",
+      "b": "One Piece / Фудзитора",
+      "hook": "Өзіме сенген бір адамды қорғау үшін маған бұйрық берген жақпен келіспеуге тура келді.",
+      "contrast": "Комиссияның жасырын тапсырмаларына қарсы шықты. · Дрессроза оқиғасында биліктің беделінен шындықты жоғары қойды.",
+      "deck": "Anime Mix",
+      "id": "p184"
+    },
+    {
+      "a": "Attack on Titan / Эрвин Смит",
+      "b": "Demon Slayer / Кагая Убуясики",
+      "hook": "Ізбасарларым менің қаншалық күшті екенімді ғана емес, олардың атынан қандай шешім қабылдайтынымды да бақылады.",
+      "contrast": "Жасақтың құрбандығына өзі де қосылды. · Өз үйін Мудзанға қарсы жоспардың бөлігі етті.",
+      "deck": "Anime Mix",
+      "id": "p441"
+    },
+    {
+      "a": "Food Wars! / Мэгуми Тадокоро",
+      "b": "Hunter × Hunter / Комүги",
+      "hook": "Тәжірибелі адам мені әлсіз көрді. Ол менің ұсақ белгілерден не түсінетінімді есепке алмады.",
+      "contrast": "Қонақтың жағдайын ескеріп жайлы тағам әзірлейді. · Көзі көрмесе де гунгидегі ықтимал жүрістерді оқиды.",
+      "deck": "Anime Mix",
+      "id": "p379"
+    },
+    {
+      "a": "Death Note / Лайт Ягами",
+      "b": "Your Name / Мицуха Миямидзу",
+      "hook": "Мен ережені бұзғанымды жұрт түсінгенше, іздеген адамымның атын біліп үлгеруім керек.",
+      "contrast": "Дәптерді қолдану үшін нысананың аты мен жүзін білуі қажет. · Такимен байланысының маңызды бөлігі есте қалмай бара жатқан есімге тіреледі.",
+      "deck": "Anime Mix",
+      "id": "p326"
+    },
+    {
+      "a": "One Piece / Нами",
+      "b": "Black Clover / Финрал Рулакейс",
+      "hook": "Командам менсіз де шайқаса алады. Бірақ керекті ақпаратты дәл уақытында жеткізбесем, артық күш көмектеспейді.",
+      "contrast": "Ауа райын оқып, бағыт белгілейді. · Кеңістіктік сиқырмен команданың орын ауыстыруын басқарады.",
+      "deck": "Anime Mix",
+      "id": "p241"
+    },
+    {
+      "a": "Hunter × Hunter / Морел Маккарнаси",
+      "b": "My Hero Academia / Твайс",
+      "hook": "Көрініп тұрған қарсыластан бұрын оның жанында не қалдырғанын тексеру керек.",
+      "contrast": "Түтіннен басқарылатын фигуралар жасайды. · Деректерін білетін нысандардың көшірмелерін жасайды.",
+      "deck": "Anime Mix",
+      "id": "p429"
+    },
+    {
+      "a": "My Hero Academia / Томура Сигараки",
+      "b": "One Piece / Бартоломью Кума",
+      "hook": "Адамға жанасу мен үшін жай қимыл емес: бірнеше секундтан кейін оның денесі мүлде басқа күйде болады.",
+      "contrast": "Жанасудан ыдыратады. · Табанша қабілетімен адамды алыстата алады.",
+      "deck": "Anime Mix",
+      "id": "p335"
+    },
+    {
+      "a": "Dororo / Дайго Кагэмицу",
+      "b": "Chainsaw Man / Дэндзи",
+      "hook": "Менің өмірімде бір келісім бар: одан алатын күштің бағасы бірден көріне бермейді.",
+      "contrast": "Иелігінің гүлденуі үшін жындарға өз баласын құрбан етті. · Почитамен армандарын көрсету жөнінде келісім жасасты.",
+      "deck": "Anime Mix",
+      "id": "p317"
+    },
+    {
+      "a": "Toilet-bound Hanako-kun / Юги Аманэ",
+      "b": "One Piece / Санджи",
+      "hook": "Менімен бірге өскен бала бір күні өзім қорғауға тиіс жақтың қарсысына шықты.",
+      "contrast": "Егізі Цукасамен болған оқиға Ханаконың өткенінің өзегі. · Винсмок әулетінің жауынгерлік тәрбиесінен бас тартты.",
+      "deck": "Anime Mix",
+      "id": "p276"
+    },
+    {
+      "a": "Hunter × Hunter / Меруем",
+      "b": "One Piece / Эдвард Ньюгейт",
+      "hook": "Ізбасарларым менің қаншалық күшті екенімді ғана емес, олардың атынан қандай шешім қабылдайтынымды да бақылады.",
+      "contrast": "Комүгимен партиялар оның патша түсінігін өзгертті. · Экипажын отбасы деп атап, Эйсті құтқаруға шықты.",
+      "deck": "Anime Mix",
+      "id": "p479"
+    },
+    {
+      "a": "One Piece / Ло Трафальгар",
+      "b": "Kakegurui / Юмеко Джабами",
+      "hook": "Жеңіске жеткендей көрінген қарсыласым маңызды шартты кеш байқады.",
+      "contrast": "Операциялық кеңістігінде заттар мен адамдарды алмастырады. · Қарсы тараптың қулық механизмін ашса да ойынды жалғастыра алады.",
+      "deck": "Anime Mix",
+      "id": "p453"
+    },
+    {
+      "a": "Kaiju No. 8 / Кикору Синомия",
+      "b": "My Hero Academia / Мирио Тогата",
+      "hook": "Мені ұстазымнан ажырататын нәрсе — оның әдісін қаншалық дәл қайталайтыным емес, шегінен қай жерде шығатыным.",
+      "contrast": "Анасының мұрасын иеленіп, өз жауынгерлік жолын жалғастырды. · Найт Айдың тәрбиесі оны Эриді қорғау таңдауына алып келді.",
+      "deck": "Anime Mix",
+      "id": "p216"
+    },
+    {
+      "a": "Solo Leveling / Эсиль Радиру",
+      "b": "Attack on Titan / Энни Леонхарт",
+      "hook": "Жекпе-жек алдында қарсыласым мені адам ретінде таныса, менің қай жақта екенімді анықтау оған қиындайды.",
+      "contrast": "Жын әулетінен шықса да Джинуге жол көрсетеді. · Қарсы жақтың адамымен жаттығып, кейін соғысады.",
+      "deck": "Anime Mix",
+      "id": "p207"
+    },
+    {
+      "a": "Chainsaw Man / Аки Хаякава",
+      "b": "Demon Slayer / Гию Томиока",
+      "hook": "Маған сенген адам жоғалғаннан кейін, оның орнын басар біреуді жай ғана таңдай салу мүмкін болмады.",
+      "contrast": "Химэноны жоғалтқан соң оның артында қалғанын көреді. · Сабитодан айырылуы өзін бағанаға лайық санауына кедергі болды.",
+      "deck": "Anime Mix",
+      "id": "p390"
+    },
+    {
+      "a": "The Promised Neverland / Рэй",
+      "b": "My Hero Academia / Хокс",
+      "hook": "Өзіме сенген бір адамды қорғау үшін маған бұйрық берген жақпен келіспеуге тура келді.",
+      "contrast": "Изабеллаға мәлімет бере тұра балаларға көмектесті. · Жасырын миссиясында Твайсқа жеке жақындығымен күресті.",
+      "deck": "Anime Mix",
+      "id": "p288"
+    },
+    {
+      "a": "Baki / Баки Ханма",
+      "b": "My Hero Academia / Тэнья Иида",
+      "hook": "Жарыс басталмай тұрып адамдар менің отбасым туралы естіген. Бұл жеңіске дайындықтың орнына жүрмеді.",
+      "contrast": "Әкесімен теңесуді армандады. · Инжениум атты қаһармандық мұраны ағасынан қабылдайды.",
+      "deck": "Anime Mix",
+      "id": "p446"
+    },
+    {
+      "a": "My Hero Academia / Кай Тисаки",
+      "b": "Avatar: The Legend of Korra / Амон",
+      "hook": "Адамға жанасу мен үшін жай қимыл емес: бірнеше секундтан кейін оның денесі мүлде басқа күйде болады.",
+      "contrast": "Зат пен денені бөлшектеп қайта жинайды. · Қан магиясы арқылы өзгенің магиясын бұғаттайды.",
+      "deck": "Anime Mix",
+      "id": "p205"
+    },
+    {
+      "a": "The Case Study of Vanitas / Ванитас",
+      "b": "Toilet-bound Hanako-kun / Нэнэ Ясиро",
+      "hook": "Мен ережені бұзғанымды жұрт түсінгенше, іздеген адамымның атын біліп үлгеруім керек.",
+      "contrast": "Кітап арқылы вампирдің бұзылған шынайы есімін қалпына келтіреді. · Мектеп аңызындағы Ханаконы шақырып, оның шын тұлғасын біртіндеп таниды.",
+      "deck": "Anime Mix",
+      "id": "p300"
+    },
+    {
+      "a": "My Hero Academia / Шото Тодороки",
+      "b": "Avatar: The Last Airbender / Зуко",
+      "hook": "Бала кезімнен әкем қойған өлшеммен бәсекелестім. Өз күшімді дәлелдеу үйдегі сол әңгімені жалғастырды.",
+      "contrast": "Шото спорт фестивалінде әкесінен қалған жалынды қолдану туралы шешім қабылдады. · Зуко әкесінің құрметін қайтару үшін Аватарды қуды.",
+      "deck": "Anime Mix",
+      "id": "p166"
+    },
+    {
+      "a": "Attack on Titan / Райнер Браун",
+      "b": "Tokyo Ghoul / Хайсэ Сасаки",
+      "hook": "Бір ұйымға кіргенде адамдар менің тегімді не денемнің табиғатын білсе, дәл солай қабылдамас еді.",
+      "contrast": "Кадет қатарында жауынгерлік миссиясын жасырды. · Тергеушілер қатарындағы өмірі Канэкидің жоғалған есімен байланысты.",
+      "deck": "Anime Mix",
+      "id": "p375"
+    },
+    {
+      "a": "One Piece / Усопп",
+      "b": "Jujutsu Kaisen / Май Дзэнин",
+      "hook": "Ұрыс басталғанда бірден жақын барсам, өзімнің ең үлкен артықшылығымды жоғалтамын.",
+      "contrast": "Мергендік пен дайындаған оққа сүйенеді. · Револьвері және жасырылған қосымша оғы бар.",
+      "deck": "Anime Mix",
+      "id": "p383"
+    },
+    {
+      "a": "Death Note / Лоулайт L",
+      "b": "The Promised Neverland / Норман",
+      "hook": "Өзіме керек жауапты табу үшін қарсы адамның жүзін емес, қандай қадам жасайтынын бақылаймын.",
+      "contrast": "L тікелей эфирдегі жалған тұлғамен Кираның орнын тарылтты. · Норман Изабелланың күдігін ескеріп қашу жоспарын құрды.",
+      "deck": "Anime Mix",
+      "id": "p449"
+    },
+    {
+      "a": "Kaiju No. 8 / Кономи Оконоги",
+      "b": "My Hero Academia / Момо Яоёродзу",
+      "hook": "Командам менсіз де шайқаса алады. Бірақ керекті ақпаратты дәл уақытында жеткізбесем, артық күш көмектеспейді.",
+      "contrast": "Операциялар кезінде үшінші дивизионға байланыс пен талдау береді. · Жағдайды талдап, командасына қажет жабдық жасайды.",
+      "deck": "Anime Mix",
+      "id": "p371"
+    },
+    {
+      "a": "Violet Evergarden / Клара Магнолия",
+      "b": "Your Name / Таки Татибана",
+      "hook": "Менен жұртқа қалған мәтінді оқыған адам оның не үшін дәл сол кезде жазылғанын кейін түсінеді.",
+      "contrast": "Қызының болашақ туған күндеріне хат дайындады. · Қолға жазылған хабарды есімнің орнына қалдырды.",
+      "deck": "Anime Mix",
+      "id": "p194"
+    },
+    {
+      "a": "Jujutsu Kaisen / Годжо Сатору",
+      "b": "One Piece / Сильверс Рэйли",
+      "hook": "Маған берілген атаққа қарап, жұрт келесі ұрпақтан не күту керегін шешеді.",
+      "contrast": "Ең күшті сиқыршы жаңа ұрпақты тәрбиелеуге көңіл бөлді. · Бұрынғы қарақшы патшаның серігі Луффиді хакиге үйретті.",
+      "deck": "Anime Mix",
+      "id": "p237"
+    },
+    {
+      "a": "Kaiju No. 8 / Кафка Хибино",
+      "b": "Dororo / Дороро",
+      "hook": "Өткен өмірімдегі бір адаммен қайта кездесуге деген үміт бүгін не істейтінімді белгілейді.",
+      "contrast": "Минамен иық тіресе шайқасу туралы бала күнгі уәдесіне оралады. · Хяккимаруды сапарында тастап кеткісі келмейді.",
+      "deck": "Anime Mix",
+      "id": "p206"
+    },
+    {
+      "a": "Baki / Джек Ханма",
+      "b": "Avatar: The Last Airbender / Аанг",
+      "hook": "Екінші мүмкіндік пайда болғанда, бұрынғы шектеуді жеңу үшін денемді қайта үйреттім.",
+      "contrast": "Әлсіз денесін өзгерту үшін қауіпті әдістерге барды. · Мұздан оянғаннан кейін қалған стихияларды меңгеруге кірісті.",
+      "deck": "Anime Mix",
+      "id": "p394"
+    },
+    {
+      "a": "Rascal Does Not Dream / Май Сакурадзима",
+      "b": "The Case Study of Vanitas / Ноэ Архивист",
+      "hook": "Басқалар көрмеген өзгерісті бірінші байқасам да, оны сөзбен дәлелдеу қиын.",
+      "contrast": "Қоғам бірте-бірте оның барын байқамай қалды. · Қан арқылы өзгенің естелігін көре алады.",
+      "deck": "Anime Mix",
+      "id": "p344"
+    },
+    {
+      "a": "My Hero Academia / Олл Майт",
+      "b": "Food Wars! / Джоичиро Юкихира",
+      "hook": "Маған берілген атаққа қарап, жұрт келесі ұрпақтан не күту керегін шешеді.",
+      "contrast": "Бейбітшілік символы болған соң өзінен кейінгі мұрагерді таңдады. · Аңызға айналған аспаз ұлын Тоцукиге жіберді.",
+      "deck": "Anime Mix",
+      "id": "p211"
+    },
+    {
+      "a": "The Promised Neverland / Эмма",
+      "b": "One Piece / Нико Робин",
+      "hook": "Үйдегілердің қолына толық шындық түссе, менің ойластырған қашу жолым жабылады.",
+      "contrast": "Балаларды Грейс Филдтен алып шығуды ұйымдастырды. · Охарадан қашып, ұзақ уақыт жалған атпен өмір сүрді.",
+      "deck": "Anime Mix",
+      "id": "p403"
+    },
+    {
+      "a": "Hunter × Hunter / Курапика",
+      "b": "Demon Slayer / Тандзиро Камадо",
+      "hook": "Керек нәтижеге бір сәтте жету үшін өз денем төлейтін бағаны саналы түрде қабылдадым.",
+      "contrast": "Император уақыты өмір ұзақтығына әсер етеді. · Алғашқы Хиноками Кагура денесіне ауыр салмақ түсірді.",
+      "deck": "Anime Mix",
+      "id": "p256"
+    },
+    {
+      "a": "The Case Study of Vanitas / Жанна",
+      "b": "Demon Slayer / Канао Цуюри",
+      "hook": "Маған сенген адам жоғалғаннан кейін, оның орнын басар біреуді жай ғана таңдай салу мүмкін болмады.",
+      "contrast": "Лукаға қорғаушы ретінде адал. · Канаэ мен Синобудың ықпалы оның шешімдерінде қалады.",
+      "deck": "Anime Mix",
+      "id": "p364"
+    },
+    {
+      "a": "Food Wars! / Сома Юкихира",
+      "b": "Black Clover / Ноэль Сильва",
+      "hook": "Бала кезімнен әкем қойған өлшеммен бәсекелестім. Өз күшімді дәлелдеу үйдегі сол әңгімені жалғастырды.",
+      "contrast": "Сома әкесі Джоичироны ас әзірлеуде жеңуді мақсат етті. · Ноэльдің күшіне бастапқыда өз әулеті күмән келтірді.",
+      "deck": "Anime Mix",
+      "id": "p400"
+    },
+    {
+      "a": "Rascal Does Not Dream / Рио Футаба",
+      "b": "Toilet-bound Hanako-kun / Нэнэ Ясиро",
+      "hook": "Басқалар көрмеген өзгерісті бірінші байқасам да, оны сөзбен дәлелдеу қиын.",
+      "contrast": "Синдром салдарынан екі нұсқасы қатар өмір сүрді. · Кәдімгі оқушы ретінде мектептің тылсым құбылыстарына араласады.",
+      "deck": "Anime Mix",
+      "id": "p292"
+    },
+    {
+      "a": "Chainsaw Man / Макима",
+      "b": "Attack on Titan / Армин Арлерт",
+      "hook": "Өзіме керек жауапты табу үшін қарсы адамның жүзін емес, қандай қадам жасайтынын бақылаймын.",
+      "contrast": "Макима Дэндзиге деген ықыласын бақылау құралына айналдырады. · Армин жаудың мақсатын оның кімді қуғанынан болжайды.",
+      "deck": "Anime Mix",
+      "id": "p333"
+    },
+    {
+      "a": "Tokyo Ghoul / Тоука Кирисима",
+      "b": "Hunter × Hunter / Киллуа Золдик",
+      "hook": "Менімен бірге өскен бала бір күні өзім қорғауға тиіс жақтың қарсысына шықты.",
+      "contrast": "Інісі Аято Аогириге қосылды. · Иллуми отбасылық бақылауды сақтағысы келді.",
+      "deck": "Anime Mix",
+      "id": "p172"
+    },
+    {
+      "a": "Jujutsu Kaisen / Мэгуми Фусигуро",
+      "b": "Black Clover / Рилл Буамортье",
+      "hook": "Көрініп тұрған қарсыластан бұрын оның жанында не қалдырғанын тексеру керек.",
+      "contrast": "Көлеңкеден сикигамилер шақырады. · Сурет сиқырымен күрделі нысандарды жасайды.",
+      "deck": "Anime Mix",
+      "id": "p254"
+    },
+    {
+      "a": "Baki / Кацүми Ороти",
+      "b": "My Hero Academia / Тэнья Иида",
+      "hook": "Жарыс басталмай тұрып адамдар менің отбасым туралы естіген. Бұл жеңіске дайындықтың орнына жүрмеді.",
+      "contrast": "Доппо Оро́тидің асыранды ұлы және каратэші. · Инжениум атты қаһармандық мұраны ағасынан қабылдайды.",
+      "deck": "Anime Mix",
+      "id": "p484"
+    },
+    {
+      "a": "Violet Evergarden / Вайолет Эвергарден",
+      "b": "Attack on Titan / Гриша Йегер",
+      "hook": "Менен жұртқа қалған мәтінді оқыған адам оның не үшін дәл сол кезде жазылғанын кейін түсінеді.",
+      "contrast": "Өзгенің сезімін хатқа түсіру арқылы сөздің салмағын түсінеді. · Жертөледегі жазбалар сыртқы әлем туралы шындықты ашты.",
+      "deck": "Anime Mix",
+      "id": "p402"
+    },
+    {
+      "a": "Food Wars! / Мэгуми Тадокоро",
+      "b": "Demon Slayer / Зэницу Агацума",
+      "hook": "Тәжірибелі адам мені әлсіз көрді. Ол менің ұсақ белгілерден не түсінетінімді есепке алмады.",
+      "contrast": "Қонақтың жағдайын ескеріп жайлы тағам әзірлейді. · Есту қабілетімен өзге адам байқамаған дыбысты ажыратады.",
+      "deck": "Anime Mix",
+      "id": "p197"
+    },
+    {
+      "a": "Solo Leveling / Эсиль Радиру",
+      "b": "Tokyo Ghoul / Амон Котаро",
+      "hook": "Жекпе-жек алдында қарсыласым мені адам ретінде таныса, менің қай жақта екенімді анықтау оған қиындайды.",
+      "contrast": "Жын әулетінен шықса да Джинуге жол көрсетеді. · Канэкимен кездесулері гульдерді біржақты көруін өзгертеді.",
+      "deck": "Anime Mix",
+      "id": "p414"
+    },
+    {
+      "a": "Kaiju No. 8 / Мина Асиро",
+      "b": "Hunter × Hunter / Поккл",
+      "hook": "Ұрыс басталғанда бірден жақын барсам, өзімнің ең үлкен артықшылығымды жоғалтамын.",
+      "contrast": "Ірі кайдзюге алыс қашықтан ауыр қарумен атады. · Аурадан түрлі қасиеті бар жебелер жасайды.",
+      "deck": "Anime Mix",
+      "id": "p331"
+    },
+    {
+      "a": "Death Note / Лайт Ягами",
+      "b": "Kakegurui / Юмеко Джабами",
+      "hook": "Жеңіске жеткендей көрінген қарсыласым маңызды шартты кеш байқады.",
+      "contrast": "Иелік пен естелік ережелерін жоспарына енгізді. · Қарсы тараптың қулық механизмін ашса да ойынды жалғастыра алады.",
+      "deck": "Anime Mix",
+      "id": "p472"
+    },
+    {
+      "a": "Demon Slayer / Синобу Кочо",
+      "b": "Food Wars! / Акира Хаяма",
+      "hook": "Менің кәсібімде қолдың дәлдігі маңызды. Бір ғана қателік қарсы алдымдағы адамның тағдырын өзгертеді.",
+      "contrast": "Шаншумен у енгізеді. · Дәмдеуіш пен хош иісті аса дәл басқарады.",
+      "deck": "Anime Mix",
+      "id": "p226"
+    },
+    {
+      "a": "Black Clover / Финрал Рулакейс",
+      "b": "Avatar: The Last Airbender / Сокка",
+      "hook": "Командам менсіз де шайқаса алады. Бірақ керекті ақпаратты дәл уақытында жеткізбесем, артық күш көмектеспейді.",
+      "contrast": "Кеңістіктік сиқырмен команданың орын ауыстыруын басқарады. · Сиқыры жоқ болса да топқа жоспар құрады.",
+      "deck": "Anime Mix",
+      "id": "p494"
+    },
+    {
+      "a": "Dororo / Хяккимару",
+      "b": "Chainsaw Man / Аки Хаякава",
+      "hook": "Менің өмірімде бір келісім бар: одан алатын күштің бағасы бірден көріне бермейді.",
+      "contrast": "Әкесінің жындармен келісімінің құнын оның денесі төледі. · Бірнеше жынмен келісім жасады.",
+      "deck": "Anime Mix",
+      "id": "p239"
+    },
+    {
+      "a": "Demon Slayer / Кагая Убуясики",
+      "b": "Jujutsu Kaisen / Масамити Яга",
+      "hook": "Ізбасарларым менің қаншалық күшті екенімді ғана емес, олардың атынан қандай шешім қабылдайтынымды да бақылады.",
+      "contrast": "Өз үйін Мудзанға қарсы жоспардың бөлігі етті. · Мектеп директоры әрі қарғыс қуыршақтарын жасаушы.",
+      "deck": "Anime Mix",
+      "id": "p495"
+    },
+    {
+      "a": "Hunter × Hunter / Гон Фрикс",
+      "b": "One Piece / Брук",
+      "hook": "Өткен өмірімдегі бір адаммен қайта кездесуге деген үміт бүгін не істейтінімді белгілейді.",
+      "contrast": "Әкесін іздеп аңшы емтиханына келді. · Лабунға қайтып бару жөнінде уәде берген.",
+      "deck": "Anime Mix",
+      "id": "p432"
+    },
+    {
+      "a": "My Hero Academia / Идзуку Мидория",
+      "b": "Attack on Titan / Эрен Йегер",
+      "hook": "Керек нәтижеге бір сәтте жету үшін өз денем төлейтін бағаны саналы түрде қабылдадым.",
+      "contrast": "Алғашында One For All қолданғанда сүйектері сынады. · Титанға айналу үшін өзіне жара салады.",
+      "deck": "Anime Mix",
+      "id": "p204"
+    },
+    {
+      "a": "Avatar: The Last Airbender / Айро",
+      "b": "Black Clover / Ями Сукэхиро",
+      "hook": "Маған берілген атаққа қарап, жұрт келесі ұрпақтан не күту керегін шешеді.",
+      "contrast": "Батыс айдаһары атанған ұстаз Зукоға басқа жолды көрсетті. · Бұқалар капитаны жұрт шеттеткен адамдардан жасақ құрды.",
+      "deck": "Anime Mix",
+      "id": "p367"
+    },
+    {
+      "a": "Rascal Does Not Dream / Сакута Адзусагава",
+      "b": "The Case Study of Vanitas / Ноэ Архивист",
+      "hook": "Басқалар көрмеген өзгерісті бірінші байқасам да, оны сөзбен дәлелдеу қиын.",
+      "contrast": "Көпшілік байқамаған Майды кітапханада көрді. · Қан арқылы өзгенің естелігін көре алады.",
+      "deck": "Anime Mix",
+      "id": "p370"
+    },
+    {
+      "a": "Tokyo Ghoul / Судзуя Джузо",
+      "b": "Hunter × Hunter / Кайт",
+      "hook": "Жекпе-жек алдында қарсыласым мені адам ретінде таныса, менің қай жақта екенімді анықтау оған қиындайды.",
+      "contrast": "Оны гуль тәрбиелеп, кейін өзі тергеуші болды. · Химера құмырсқаларымен шайқасқаннан кейін өзі жаңа денеге келді.",
+      "deck": "Anime Mix",
+      "id": "p337"
+    },
+    {
+      "a": "My Hero Academia / Шото Тодороки",
+      "b": "Food Wars! / Эрина Накири",
+      "hook": "Бала кезімнен әкем қойған өлшеммен бәсекелестім. Өз күшімді дәлелдеу үйдегі сол әңгімені жалғастырды.",
+      "contrast": "Шото спорт фестивалінде әкесінен қалған жалынды қолдану туралы шешім қабылдады. · Эрина әкесінің аспаздық идеологиясына қарсы шықты.",
+      "deck": "Anime Mix",
+      "id": "p348"
+    },
+    {
+      "a": "Avatar: The Last Airbender / Тофф Бейфонг",
+      "b": "Hunter × Hunter / Комүги",
+      "hook": "Тәжірибелі адам мені әлсіз көрді. Ол менің ұсақ белгілерден не түсінетінімді есепке алмады.",
+      "contrast": "Жер дірілін сезіп қозғалысты оқиды. · Көзі көрмесе де гунгидегі ықтимал жүрістерді оқиды.",
+      "deck": "Anime Mix",
+      "id": "p482"
+    },
+    {
+      "a": "Solo Leveling / Сон Джину",
+      "b": "Baki / Джек Ханма",
+      "hook": "Екінші мүмкіндік пайда болғанда, бұрынғы шектеуді жеңу үшін денемді қайта үйреттім.",
+      "contrast": "Күнделікті тапсырмалар күшін өзгертті. · Әлсіз денесін өзгерту үшін қауіпті әдістерге барды.",
+      "deck": "Anime Mix",
+      "id": "p437"
+    },
+    {
+      "a": "Jujutsu Kaisen / Махито",
+      "b": "One Piece / Бартоломью Кума",
+      "hook": "Адамға жанасу мен үшін жай қимыл емес: бірнеше секундтан кейін оның денесі мүлде басқа күйде болады.",
+      "contrast": "Жан пішінін өзгертіп денені қайта қалыптайды. · Табанша қабілетімен адамды алыстата алады.",
+      "deck": "Anime Mix",
+      "id": "p231"
+    },
+    {
+      "a": "Attack on Titan / Леви Аккерман",
+      "b": "Demon Slayer / Гию Томиока",
+      "hook": "Маған сенген адам жоғалғаннан кейін, оның орнын басар біреуді жай ғана таңдай салу мүмкін болмады.",
+      "contrast": "Эрвинге берген уәдесі Зикпен есеп айырысуына ықпал етті. · Сабитодан айырылуы өзін бағанаға лайық санауына кедергі болды.",
+      "deck": "Anime Mix",
+      "id": "p338"
+    },
+    {
+      "a": "Attack on Titan / Жан Кирштейн",
+      "b": "One Piece / Фудзитора",
+      "hook": "Өзіме сенген бір адамды қорғау үшін маған бұйрық берген жақпен келіспеуге тура келді.",
+      "contrast": "Қауіпсіз өмірден бас тартып Барлаушыларды таңдады. · Дрессроза оқиғасында биліктің беделінен шындықты жоғары қойды.",
+      "deck": "Anime Mix",
+      "id": "p492"
+    },
+    {
+      "a": "The Promised Neverland / Рэй",
+      "b": "One Piece / Санджи",
+      "hook": "Үйдегілердің қолына толық шындық түссе, менің ойластырған қашу жолым жабылады.",
+      "contrast": "Бақылау құрылғысы мен Изабелла жайлы білімін пайдаланды. · Бала кезінде Рэйдзю оған әулетінен кетуге мүмкіндік берді.",
+      "deck": "Anime Mix",
+      "id": "p377"
+    },
+    {
+      "a": "The Case Study of Vanitas / Ванитас",
+      "b": "Your Name / Мицуха Миямидзу",
+      "hook": "Мен ережені бұзғанымды жұрт түсінгенше, іздеген адамымның атын біліп үлгеруім керек.",
+      "contrast": "Кітап арқылы вампирдің бұзылған шынайы есімін қалпына келтіреді. · Такимен байланысының маңызды бөлігі есте қалмай бара жатқан есімге тіреледі.",
+      "deck": "Anime Mix",
+      "id": "p196"
+    },
+    {
+      "a": "Attack on Titan / Райнер Браун",
+      "b": "My Hero Academia / Шинсо Хитоси",
+      "hook": "Бір ұйымға кіргенде адамдар менің тегімді не денемнің табиғатын білсе, дәл солай қабылдамас еді.",
+      "contrast": "Кадет қатарында жауынгерлік миссиясын жасырды. · Адамдар оның миға ықпал ететін қабілетін зұлымға лайық көрді.",
+      "deck": "Anime Mix",
+      "id": "p297"
+    },
+    {
+      "a": "Hunter × Hunter / Меруем",
+      "b": "Black Clover / Юлий Новахроно",
+      "hook": "Ізбасарларым менің қаншалық күшті екенімді ғана емес, олардың атынан қандай шешім қабылдайтынымды да бақылады.",
+      "contrast": "Комүгимен партиялар оның патша түсінігін өзгертті. · Сиқыршы патша ретінде патшалық тұрғындарын қорғады.",
+      "deck": "Anime Mix",
+      "id": "p399"
+    },
+    {
+      "a": "Hunter × Hunter / Морел Маккарнаси",
+      "b": "One Piece / Канджуро",
+      "hook": "Көрініп тұрған қарсыластан бұрын оның жанында не қалдырғанын тексеру керек.",
+      "contrast": "Түтіннен басқарылатын фигуралар жасайды. · Салған суреттерін тірілтеді.",
+      "deck": "Anime Mix",
+      "id": "p228"
+    },
+    {
+      "a": "One Piece / Усопп",
+      "b": "My Hero Academia / Леди Наган",
+      "hook": "Ұрыс басталғанда бірден жақын барсам, өзімнің ең үлкен артықшылығымды жоғалтамын.",
+      "contrast": "Мергендік пен дайындаған оққа сүйенеді. · Винтовка қабілеті мен арнайы оқтарын пайдаланады.",
+      "deck": "Anime Mix",
+      "id": "p279"
+    },
+    {
+      "a": "Food Wars! / Такуми Альдини",
+      "b": "Baki / Баки Ханма",
+      "hook": "Жарыс басталмай тұрып адамдар менің отбасым туралы естіген. Бұл жеңіске дайындықтың орнына жүрмеді.",
+      "contrast": "Егізімен бірге отбасылық итальян асханасынан келді. · Әкесімен теңесуді армандады.",
+      "deck": "Anime Mix",
+      "id": "p465"
+    },
+    {
+      "a": "My Hero Academia / Айзава Шота",
+      "b": "One Piece / Ло Трафальгар",
+      "hook": "Жеңіске жеткендей көрінген қарсыласым маңызды шартты кеш байқады.",
+      "contrast": "Көзі нысананы көріп тұрған кезде қабілетін өшіреді. · Операциялық кеңістігінде заттар мен адамдарды алмастырады.",
+      "deck": "Anime Mix",
+      "id": "p365"
+    },
+    {
+      "a": "Avatar: The Last Airbender / Аанг",
+      "b": "My Hero Academia / Мирио Тогата",
+      "hook": "Мені ұстазымнан ажырататын нәрсе — оның әдісін қаншалық дәл қайталайтыным емес, шегінен қай жерде шығатыным.",
+      "contrast": "Озайды тоқтатуда бұрынғы Аватарлардың кеңесінен өзге жол тапты. · Найт Айдың тәрбиесі оны Эриді қорғау таңдауына алып келді.",
+      "deck": "Anime Mix",
+      "id": "p346"
+    },
+    {
+      "a": "Kaiju No. 8 / Кафка Хибино",
+      "b": "Black Clover / Грэй",
+      "hook": "Бір ұйымға кіргенде адамдар менің тегімді не денемнің табиғатын білсе, дәл солай қабылдамас еді.",
+      "contrast": "Қорғаныс жасағында кайдзю тұлғасын жасырды. · Қара бұқалар оның таныс бейнесі нағыз келбеті емес екенін кейін көреді.",
+      "deck": "Anime Mix",
+      "id": "p323"
+    },
+    {
+      "a": "One Piece / Нами",
+      "b": "My Hero Academia / Момо Яоёродзу",
+      "hook": "Командам менсіз де шайқаса алады. Бірақ керекті ақпаратты дәл уақытында жеткізбесем, артық күш көмектеспейді.",
+      "contrast": "Ауа райын оқып, бағыт белгілейді. · Жағдайды талдап, командасына қажет жабдық жасайды.",
+      "deck": "Anime Mix",
+      "id": "p440"
+    },
+    {
+      "a": "Attack on Titan / Эрвин Смит",
+      "b": "One Piece / Эдвард Ньюгейт",
+      "hook": "Ізбасарларым менің қаншалық күшті екенімді ғана емес, олардың атынан қандай шешім қабылдайтынымды да бақылады.",
+      "contrast": "Жасақтың құрбандығына өзі де қосылды. · Экипажын отбасы деп атап, Эйсті құтқаруға шықты.",
+      "deck": "Anime Mix",
+      "id": "p217"
+    },
+    {
+      "a": "Kakegurui / Юмеко Джабами",
+      "b": "Death Note / Лоулайт L",
+      "hook": "Өзіме керек жауапты табу үшін қарсы адамның жүзін емес, қандай қадам жасайтынын бақылаймын.",
+      "contrast": "Юмеко үстелдегі алдауды байқап, тәуекелді әдейі қабылдайды. · L тікелей эфирдегі жалған тұлғамен Кираның орнын тарылтты.",
+      "deck": "Anime Mix",
+      "id": "p177"
+    },
+    {
+      "a": "Chainsaw Man / Дэндзи",
+      "b": "Hunter × Hunter / Курапика",
+      "hook": "Менің өмірімде бір келісім бар: одан алатын күштің бағасы бірден көріне бермейді.",
+      "contrast": "Почитамен армандарын көрсету жөнінде келісім жасасты. · Қатал шектеу оның тізбегін ерекше күшті етті.",
+      "deck": "Anime Mix",
+      "id": "p343"
+    },
+    {
+      "a": "Tokyo Ghoul / Тоука Кирисима",
+      "b": "Toilet-bound Hanako-kun / Юги Аманэ",
+      "hook": "Менімен бірге өскен бала бір күні өзім қорғауға тиіс жақтың қарсысына шықты.",
+      "contrast": "Інісі Аято Аогириге қосылды. · Егізі Цукасамен болған оқиға Ханаконың өткенінің өзегі.",
+      "deck": "Anime Mix",
+      "id": "p445"
+    },
+    {
+      "a": "Violet Evergarden / Вайолет Эвергарден",
+      "b": "Dororo / Дороро",
+      "hook": "Өткен өмірімдегі бір адаммен қайта кездесуге деген үміт бүгін не істейтінімді белгілейді.",
+      "contrast": "Гилберттің тағдыры мен соңғы сөздері оның сапарын бағыттайды. · Хяккимаруды сапарында тастап кеткісі келмейді.",
+      "deck": "Anime Mix",
+      "id": "p413"
+    },
+    {
+      "a": "Avatar: The Last Airbender / Зуко",
+      "b": "My Hero Academia / Хокс",
+      "hook": "Өзіме сенген бір адамды қорғау үшін маған бұйрық берген жақпен келіспеуге тура келді.",
+      "contrast": "От елінен кетіп, Аангты жаттықтырды. · Жасырын миссиясында Твайсқа жеке жақындығымен күресті.",
+      "deck": "Anime Mix",
+      "id": "p416"
+    },
+    {
+      "a": "Attack on Titan / Энни Леонхарт",
+      "b": "Tokyo Ghoul / Амон Котаро",
+      "hook": "Жекпе-жек алдында қарсыласым мені адам ретінде таныса, менің қай жақта екенімді анықтау оған қиындайды.",
+      "contrast": "Қарсы жақтың адамымен жаттығып, кейін соғысады. · Канэкимен кездесулері гульдерді біржақты көруін өзгертеді.",
+      "deck": "Anime Mix",
+      "id": "p389"
+    },
+    {
+      "a": "Hunter × Hunter / Хисока",
+      "b": "Jujutsu Kaisen / Мэгуми Фусигуро",
+      "hook": "Жеңіске жеткендей көрінген қарсыласым маңызды шартты кеш байқады.",
+      "contrast": "Серпімді аурасын білдіртпей жабыстырады. · Көлеңкелерді шабуыл мен жасырын орын ретінде пайдаланады.",
+      "deck": "Anime Mix",
+      "id": "p261"
+    }
+  ]
+}

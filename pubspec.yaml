@@ -1,0 +1,26 @@
+name: secret_frame
+description: A pass-and-play hidden-character game.
+version: 1.1.0+2
+publish_to: none
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  http: 1.2.2
+  flutter_secure_storage: 9.2.2
+  shared_preferences: 2.3.2
+  path_provider: 2.1.4
+  package_info_plus: 8.0.2
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/game.json
+    - assets/characters/
+    - assets/design/pattern.png
+    - assets/languages.json
